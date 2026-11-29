@@ -1,0 +1,40 @@
+{
+  "theme": "transportation",
+  "easy": {
+    "words": [
+      "BUS",
+      "JET",
+      "TAXI",
+      "TRUCK",
+      "VAN",
+      "FERRY",
+      "RIDE",
+      "RAIL"
+    ]
+  },
+  "medium": {
+    "words": [
+      "BICYCLE",
+      "TRAMWAY",
+      "SUBWAY",
+      "AIRPLANE",
+      "LORRY",
+      "CARRIAGE",
+      "MOTORBIKE",
+      "HELICOPTER"
+    ]
+  },
+  "hard": {
+    "words": [
+      "TRANSPORT",
+      "AUTOMOBILE",
+      "INTERSTATE",
+      "RAILROAD",
+      "SPEEDBOAT",
+      "SHIPWRECK",
+      "CROSSROADS",
+      "NAVIGATION",
+      "PRACTICAL"
+    ]
+  }
+}

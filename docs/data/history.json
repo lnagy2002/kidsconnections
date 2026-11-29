@@ -461,7 +461,9 @@
     "MUG",
     "PLATE",
     "SPATULA",
-    "SPOON"
+    "SPOON",
+    "TAXI",
+    "TRUCK"
   ],
   "medium": [
     "MYSTIC",
@@ -960,7 +962,15 @@
     "RANGE",
     "SLICING",
     "FRIDGE",
-    "FOODIE"
+    "FOODIE",
+    "BICYCLE",
+    "TRAMWAY",
+    "SUBWAY",
+    "AIRPLANE",
+    "LORRY",
+    "CARRIAGE",
+    "MOTORBIKE",
+    "HELICOPTER"
   ],
   "hard": [
     "EXEMPLARY",
@@ -1460,6 +1470,13 @@
     "BAKING",
     "DISHWASHER",
     "BASTING",
-    "TOASTER"
+    "TOASTER",
+    "TRANSPORT",
+    "INTERSTATE",
+    "RAILROAD",
+    "SPEEDBOAT",
+    "SHIPWRECK",
+    "CROSSROADS",
+    "NAVIGATION"
   ]
 }

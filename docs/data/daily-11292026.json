@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "11292026-E",
+    "generatedAt": "2026-11-29T07:49:27.937Z",
+    "groups": [
+      {
+        "name": "Backpack basics",
+        "items": [
+          "pencil",
+          "eraser",
+          "notebook",
+          "crayon"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Farm friends",
+        "items": [
+          "cow",
+          "sheep",
+          "chick",
+          "pig"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Weather wonders",
+        "items": [
+          "rain",
+          "sun",
+          "cloud",
+          "snow"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Wheels on the road",
+        "items": [
+          "car",
+          "bike",
+          "bus",
+          "skateboard"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Fresh Connections puzzle set for 11/29/2026. 4 easy groups with clear, concrete themes for young learners."
+  },
+  "medium": {
+    "id": "11292026-M",
+    "generatedAt": "2026-11-29T07:49:27.937Z",
+    "groups": [
+      {
+        "name": "Fire safety terms",
+        "items": [
+          "alarm",
+          "drill",
+          "escape",
+          "proof"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words that fly",
+        "items": [
+          "butter",
+          "dragon",
+          "fire",
+          "may"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Book-building words",
+        "items": [
+          "note",
+          "text",
+          "story",
+          "cook"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Board-building words",
+        "items": [
+          "black",
+          "white",
+          "surf",
+          "skate"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Medium groups include cross-over temptations: each item complements a common second word (fire, fly, book, board)."
+  },
+  "hard": {
+    "id": "11292026-H",
+    "generatedAt": "2026-11-29T07:49:27.937Z",
+    "groups": [
+      {
+        "name": "Words with many meanings",
+        "items": [
+          "bank",
+          "bat",
+          "pitch",
+          "spring"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Words with different pronunciations",
+        "items": [
+          "lead",
+          "bass",
+          "close",
+          "wind"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Color-objects",
+        "items": [
+          "orange",
+          "olive",
+          "rose",
+          "lime"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Sun-formed compounds",
+        "items": [
+          "rise",
+          "set",
+          "shine",
+          "beam"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Hard puzzles feature abstract connections and polysemy. Cross-over temptations are present but each item fits only one group."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "date": "11292026",
+  "levels": {
+    "easy": [
+      {
+        "q": "apple : tree ::",
+        "choices": [
+          "carrot : garden",
+          "potato : soil",
+          "grape : vine",
+          "peach : orchard"
+        ],
+        "answer": 0
+      }
+    ],
+    "medium": [
+      {
+        "q": "drum : hit ::",
+        "choices": [
+          "flute : blow",
+          "piano : strike",
+          "guitar : pluck",
+          "saxophone : blow"
+        ],
+        "answer": 0
+      }
+    ],
+    "hard": [
+      {
+        "q": "rain : flood ::",
+        "choices": [
+          "sun : drought",
+          "snow : melt",
+          "wind : calm",
+          "fire : smoke"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

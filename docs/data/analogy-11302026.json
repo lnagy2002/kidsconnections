@@ -1,0 +1,41 @@
+{
+  "date": "11302026",
+  "levels": {
+    "easy": [
+      {
+        "q": "car : garage ::",
+        "choices": [
+          "banana : tree",
+          "fish : ocean",
+          "spoon : drawer",
+          "apple : bush"
+        ],
+        "answer": 1
+      }
+    ],
+    "medium": [
+      {
+        "q": "wallet : money ::",
+        "choices": [
+          "ocean : fish",
+          "jar : cookies",
+          "basket : fruit",
+          "cup : drink"
+        ],
+        "answer": 1
+      }
+    ],
+    "hard": [
+      {
+        "q": "thirst : water ::",
+        "choices": [
+          "problem : solution",
+          "cold : ice",
+          "hunger : meal",
+          "happiness : joy"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

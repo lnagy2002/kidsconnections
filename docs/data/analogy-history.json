@@ -45,7 +45,8 @@
     "cat : kitten :: cow : calf",
     "bee : honey :: spider : web",
     "car : garage :: book : shelf",
-    "apple : tree :: carrot : garden"
+    "apple : tree :: carrot : garden",
+    "car : garage :: fish : ocean"
   ],
   "medium": [
     "apple : fruit :: screwdriver : tool",
@@ -93,7 +94,8 @@
     "library : read :: forest : walk",
     "ant : colony :: bee : hive",
     "wheel : car :: book : library",
-    "drum : hit :: flute : blow"
+    "drum : hit :: flute : blow",
+    "wallet : money :: jar : cookies"
   ],
   "hard": [
     "happy : unhappy :: kind : unkind",
@@ -141,6 +143,7 @@
     "wolf : pack :: deer : herd",
     "happy : unhappy :: safe : unsafe",
     "thirst : water :: pain : medicine",
-    "rain : flood :: sun : drought"
+    "rain : flood :: sun : drought",
+    "thirst : water :: problem : solution"
   ]
 }

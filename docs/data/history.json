@@ -970,7 +970,12 @@
     "LORRY",
     "CARRIAGE",
     "MOTORBIKE",
-    "HELICOPTER"
+    "HELICOPTER",
+    "MOUNTAIN",
+    "RIVERBANK",
+    "WILDLIFE",
+    "TRAILS",
+    "BRANCHES"
   ],
   "hard": [
     "EXEMPLARY",
@@ -1477,6 +1482,14 @@
     "SPEEDBOAT",
     "SHIPWRECK",
     "CROSSROADS",
-    "NAVIGATION"
+    "NAVIGATION",
+    "UNDERBRUSH",
+    "SCENERY",
+    "WILDFLOWER",
+    "PREDATOR",
+    "ECOLOGY",
+    "CAMOUFLAGE",
+    "INTERTWINE",
+    "BIRDWATCH"
   ]
 }

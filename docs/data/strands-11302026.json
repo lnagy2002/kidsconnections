@@ -1,0 +1,40 @@
+{
+  "theme": "the forest",
+  "easy": {
+    "words": [
+      "TREE",
+      "BARK",
+      "MOSS",
+      "WIND",
+      "FERN",
+      "WORM",
+      "HILL",
+      "CAVE"
+    ]
+  },
+  "medium": {
+    "words": [
+      "FOREST",
+      "ANIMAL",
+      "MOUNTAIN",
+      "JUNGLE",
+      "RIVERBANK",
+      "WILDLIFE",
+      "TRAILS",
+      "BRANCHES"
+    ]
+  },
+  "hard": {
+    "words": [
+      "UNDERBRUSH",
+      "SCENERY",
+      "WILDFLOWER",
+      "PREDATOR",
+      "ECOLOGY",
+      "CAMOUFLAGE",
+      "SPECTRUM",
+      "INTERTWINE",
+      "BIRDWATCH"
+    ]
+  }
+}

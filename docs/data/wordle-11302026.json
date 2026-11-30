@@ -1,0 +1,19 @@
+{
+  "easy": "STAR",
+  "medium": "SMILE",
+  "hard": "SPRING",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "A bright point you see in the night sky."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "A happy curve on your face."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A metal coil that can bounce like a toy."
+    }
+  }
+}

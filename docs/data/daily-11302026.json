@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "11302026-E",
+    "generatedAt": "2026-11-30T08:50:28.902Z",
+    "groups": [
+      {
+        "name": "Kitchen Basics",
+        "items": [
+          "spoon",
+          "pan",
+          "fork",
+          "bowl"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Back-to-School Tools",
+        "items": [
+          "pencil",
+          "notebook",
+          "eraser",
+          "chalk"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things That Come in Pairs",
+        "items": [
+          "gloves",
+          "shoes",
+          "socks",
+          "mittens"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Quenchers",
+        "items": [
+          "water",
+          "juice",
+          "milk",
+          "tea"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Fresh 11/30/2026 easy puzzle set. Four concrete groups with 4 items each. All items are kid-friendly and unique across the three difficulty levels."
+  },
+  "medium": {
+    "id": "11302026-M",
+    "generatedAt": "2026-11-30T08:50:28.902Z",
+    "groups": [
+      {
+        "name": "Snow Compounds",
+        "items": [
+          "ball",
+          "man",
+          "flake",
+          "cone"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Fire-Word Pairs",
+        "items": [
+          "alarm",
+          "station",
+          "fighter",
+          "proof"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Rain-Related Pairs",
+        "items": [
+          "bow",
+          "coat",
+          "forest",
+          "check"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Sun-Word Pairs",
+        "items": [
+          "rise",
+          "set",
+          "flower",
+          "shine"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Fresh 11/30/2026 medium puzzle set. Each group follows a prefix-pair pattern (snow-, fire-, rain-, sun-). Some items may tempt you to group them incorrectly; stay with the intended pattern to earn full points."
+  },
+  "hard": {
+    "id": "11302026-H",
+    "generatedAt": "2026-11-30T08:50:28.902Z",
+    "groups": [
+      {
+        "name": "Noun-Verb Pairs",
+        "items": [
+          "play",
+          "light",
+          "watch",
+          "dance"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Animal-Verbs",
+        "items": [
+          "bat",
+          "seal",
+          "crane",
+          "fox"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Same Spelling, Different Sounds",
+        "items": [
+          "wind",
+          "lead",
+          "tear",
+          "read"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Colors That Are Foods",
+        "items": [
+          "orange",
+          "plum",
+          "sage",
+          "peach"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Fresh 11/30/2026 hard puzzle set. Includes polysemes, heteronyms, and color-food overlaps. Cross-over temptations are present to challenge you: items might seem to fit multiple groups but only belong to the intended one."
+  }
+}

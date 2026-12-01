@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12012026-E",
+    "generatedAt": "2026-12-01T16:26:08.942Z",
+    "groups": [
+      {
+        "name": "Circles and Rounds",
+        "items": [
+          "ball",
+          "coin",
+          "ring",
+          "plate"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Kitchen Helpers",
+        "items": [
+          "spoon",
+          "fork",
+          "bowl",
+          "pan"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Sunny Yellow Picks",
+        "items": [
+          "banana",
+          "lemon",
+          "corn",
+          "mustard"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Park Pals",
+        "items": [
+          "fox",
+          "rabbit",
+          "owl",
+          "frog"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Fresh, kid-friendly connections puzzles for 12/01/2026 in easy mode."
+  },
+  "medium": {
+    "id": "12012026-M",
+    "generatedAt": "2026-12-01T16:26:08.942Z",
+    "groups": [
+      {
+        "name": "Compound Word Club",
+        "items": [
+          "notebook",
+          "backpack",
+          "raincoat",
+          "keyboard"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Fire-Word Phrases",
+        "items": [
+          "alarm",
+          "drill",
+          "hose",
+          "exit"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Colorful Foods",
+        "items": [
+          "olive",
+          "peach",
+          "sage",
+          "lime"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Things to Sit On",
+        "items": [
+          "chair",
+          "table",
+          "desk",
+          "sofa"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Medium puzzles mix simple wordplay with familiar compound words. Watch for words that could appear to fit another group but belong in their assigned one."
+  },
+  "hard": {
+    "id": "12012026-H",
+    "generatedAt": "2026-12-01T16:26:08.942Z",
+    "groups": [
+      {
+        "name": "Words with Many Senses",
+        "items": [
+          "bat",
+          "bank",
+          "spring",
+          "rock"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Noun-Verb Pairs",
+        "items": [
+          "play",
+          "watch",
+          "brush",
+          "stamp"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Heteronyms Parade",
+        "items": [
+          "lead",
+          "wind",
+          "bow",
+          "tear"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Un- Opposites",
+        "items": [
+          "usual",
+          "kind",
+          "safe",
+          "clear"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Hard puzzles emphasize abstract connections and words with multiple meanings. Includes intentional cross-fit temptations to challenge careful grouping."
+  }
+}

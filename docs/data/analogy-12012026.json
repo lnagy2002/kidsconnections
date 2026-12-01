@@ -1,0 +1,41 @@
+{
+  "date": "12012026",
+  "levels": {
+    "easy": [
+      {
+        "q": "pebble : boulder ::",
+        "choices": [
+          "fish : whale",
+          "ant : elephant",
+          "feather : bird",
+          "germ : virus"
+        ],
+        "answer": 0
+      }
+    ],
+    "medium": [
+      {
+        "q": "wallet : money ::",
+        "choices": [
+          "jar : fruit",
+          "box : toys",
+          "shelf : books",
+          "basket : flowers"
+        ],
+        "answer": 0
+      }
+    ],
+    "hard": [
+      {
+        "q": "hexagon : 6 sides ::",
+        "choices": [
+          "triangle : 3 sides",
+          "square : 4 angles",
+          "octagon : 8 corners",
+          "circle : no sides"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+}

@@ -46,7 +46,8 @@
     "bee : honey :: spider : web",
     "car : garage :: book : shelf",
     "apple : tree :: carrot : garden",
-    "car : garage :: fish : ocean"
+    "car : garage :: fish : ocean",
+    "pebble : boulder :: fish : whale"
   ],
   "medium": [
     "apple : fruit :: screwdriver : tool",
@@ -95,7 +96,8 @@
     "ant : colony :: bee : hive",
     "wheel : car :: book : library",
     "drum : hit :: flute : blow",
-    "wallet : money :: jar : cookies"
+    "wallet : money :: jar : cookies",
+    "wallet : money :: jar : fruit"
   ],
   "hard": [
     "happy : unhappy :: kind : unkind",
@@ -144,6 +146,7 @@
     "happy : unhappy :: safe : unsafe",
     "thirst : water :: pain : medicine",
     "rain : flood :: sun : drought",
-    "thirst : water :: problem : solution"
+    "thirst : water :: problem : solution",
+    "hexagon : 6 sides :: octagon : 8 corners"
   ]
 }

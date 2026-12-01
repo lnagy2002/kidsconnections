@@ -1,0 +1,40 @@
+{
+  "theme": "insects and bugs",
+  "easy": {
+    "words": [
+      "FLY",
+      "BUG",
+      "LICE",
+      "MITE",
+      "GRUB",
+      "TERM",
+      "FLEA",
+      "ANTY"
+    ]
+  },
+  "medium": {
+    "words": [
+      "LARVA",
+      "WINGED",
+      "CATER",
+      "MANTIS",
+      "TIGERS",
+      "CICADA",
+      "BEETLE",
+      "MOSQUITO"
+    ]
+  },
+  "hard": {
+    "words": [
+      "LEPIDOPTERA",
+      "HONEYBEE",
+      "HORNED",
+      "DRAGONFLY",
+      "COCKROACH",
+      "WORMWOOD",
+      "FLYTRAP",
+      "TARANTULA",
+      "EMBROIDERY"
+    ]
+  }
+}

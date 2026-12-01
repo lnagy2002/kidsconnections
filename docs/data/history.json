@@ -463,7 +463,10 @@
     "SPATULA",
     "SPOON",
     "TAXI",
-    "TRUCK"
+    "TRUCK",
+    "LICE",
+    "GRUB",
+    "ANTY"
   ],
   "medium": [
     "MYSTIC",
@@ -975,7 +978,12 @@
     "RIVERBANK",
     "WILDLIFE",
     "TRAILS",
-    "BRANCHES"
+    "BRANCHES",
+    "LARVA",
+    "WINGED",
+    "CATER",
+    "BEETLE",
+    "MOSQUITO"
   ],
   "hard": [
     "EXEMPLARY",
@@ -1490,6 +1498,14 @@
     "ECOLOGY",
     "CAMOUFLAGE",
     "INTERTWINE",
-    "BIRDWATCH"
+    "BIRDWATCH",
+    "LEPIDOPTERA",
+    "HORNED",
+    "DRAGONFLY",
+    "COCKROACH",
+    "WORMWOOD",
+    "FLYTRAP",
+    "TARANTULA",
+    "EMBROIDERY"
   ]
 }

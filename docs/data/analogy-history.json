@@ -47,7 +47,8 @@
     "car : garage :: book : shelf",
     "apple : tree :: carrot : garden",
     "car : garage :: fish : ocean",
-    "pebble : boulder :: fish : whale"
+    "pebble : boulder :: fish : whale",
+    "small : big :: tiny : huge"
   ],
   "medium": [
     "apple : fruit :: screwdriver : tool",
@@ -97,7 +98,8 @@
     "wheel : car :: book : library",
     "drum : hit :: flute : blow",
     "wallet : money :: jar : cookies",
-    "wallet : money :: jar : fruit"
+    "wallet : money :: jar : fruit",
+    "broom : sweep :: paintbrush : draw"
   ],
   "hard": [
     "happy : unhappy :: kind : unkind",
@@ -147,6 +149,7 @@
     "thirst : water :: pain : medicine",
     "rain : flood :: sun : drought",
     "thirst : water :: problem : solution",
-    "hexagon : 6 sides :: octagon : 8 corners"
+    "hexagon : 6 sides :: octagon : 8 corners",
+    "surgeon : scalpel :: artist : palette"
   ]
 }

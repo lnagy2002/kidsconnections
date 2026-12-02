@@ -1,0 +1,41 @@
+{
+  "date": "12022026",
+  "levels": {
+    "easy": [
+      {
+        "q": "small : big ::",
+        "choices": [
+          "tiny : huge",
+          "fast : slow",
+          "happy : sad",
+          "bright : dark"
+        ],
+        "answer": 0
+      }
+    ],
+    "medium": [
+      {
+        "q": "broom : sweep ::",
+        "choices": [
+          "fork : eat",
+          "paintbrush : draw",
+          "pencil : read",
+          "scissors : cut"
+        ],
+        "answer": 1
+      }
+    ],
+    "hard": [
+      {
+        "q": "surgeon : scalpel ::",
+        "choices": [
+          "artist : palette",
+          "engineer : blueprint",
+          "writer : paper",
+          "athlete : gym"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

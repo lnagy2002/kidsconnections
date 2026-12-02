@@ -1,0 +1,19 @@
+{
+  "easy": "MOON",
+  "medium": "APPLE",
+  "hard": "BRIGHT",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "A round light in the night sky you can see."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "A round fruit that tastes sweet and is crisp."
+    },
+    "hard": {
+      "pos": "adjective",
+      "text": "Full of light and easy to notice."
+    }
+  }
+}

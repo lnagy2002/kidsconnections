@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12022026-E",
+    "generatedAt": "2026-12-02T21:51:40.314Z",
+    "groups": [
+      {
+        "name": "Footwear Favorites",
+        "items": [
+          "shoes",
+          "socks",
+          "boots",
+          "sandals"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Juicy Fruits",
+        "items": [
+          "apple",
+          "banana",
+          "orange",
+          "grape"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Drinking Vessels",
+        "items": [
+          "cup",
+          "glass",
+          "mug",
+          "bottle"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Writing Tools",
+        "items": [
+          "pencil",
+          "pen",
+          "crayon",
+          "marker"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Easy level uses concrete, everyday items grouped by clear, visual themes."
+  },
+  "medium": {
+    "id": "12022026-M",
+    "generatedAt": "2026-12-02T21:51:40.314Z",
+    "groups": [
+      {
+        "name": "Noun-Verb Pairs",
+        "items": [
+          "pan",
+          "bat",
+          "seal",
+          "duck"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Color-Food Friends",
+        "items": [
+          "peach",
+          "lime",
+          "salmon",
+          "olive"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Two Pronunciations Words",
+        "items": [
+          "lead",
+          "bass",
+          "wind",
+          "row"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Farm Animals",
+        "items": [
+          "horse",
+          "cow",
+          "sheep",
+          "pig"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Medium puzzles introduce wordplay and slightly trickier categories; some items could tempt you to place them in another group (cross-over temptation)."
+  },
+  "hard": {
+    "id": "12022026-H",
+    "generatedAt": "2026-12-02T21:51:40.314Z",
+    "groups": [
+      {
+        "name": "Drop-a-Letter Word Tricks",
+        "items": [
+          "scent",
+          "knight",
+          "ghost",
+          "phone"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Silent-Letter Starter Words",
+        "items": [
+          "knock",
+          "knob",
+          "gnome",
+          "wrist"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Two Pronunciations Group",
+        "items": [
+          "polish",
+          "minute",
+          "record",
+          "live"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Prefix Re-Repeat Group",
+        "items": [
+          "redo",
+          "replay",
+          "reuse",
+          "rethink"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Hard puzzles emphasize abstract connections and words with pronunciation quirks or letter patterns to challenge the solver."
+  }
+}

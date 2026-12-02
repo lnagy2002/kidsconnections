@@ -466,7 +466,8 @@
     "TRUCK",
     "LICE",
     "GRUB",
-    "ANTY"
+    "ANTY",
+    "SKIM"
   ],
   "medium": [
     "MYSTIC",
@@ -983,7 +984,13 @@
     "WINGED",
     "CATER",
     "BEETLE",
-    "MOSQUITO"
+    "MOSQUITO",
+    "SUNSET",
+    "COOLER",
+    "SWIMSUIT",
+    "TOWELS",
+    "WETSUIT",
+    "BOARDER"
   ],
   "hard": [
     "EXEMPLARY",
@@ -1506,6 +1513,15 @@
     "WORMWOOD",
     "FLYTRAP",
     "TARANTULA",
-    "EMBROIDERY"
+    "EMBROIDERY",
+    "SUNBATHING",
+    "SANDCASTLE",
+    "KAYAKING",
+    "SNORKELING",
+    "SURFBOARD",
+    "UNDERWATER",
+    "SEASIDE",
+    "BREEZE",
+    "LIFEGUARD"
   ]
 }

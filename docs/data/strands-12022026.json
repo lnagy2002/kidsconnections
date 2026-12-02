@@ -1,0 +1,40 @@
+{
+  "theme": "the beach",
+  "easy": {
+    "words": [
+      "SUN",
+      "SAND",
+      "SEA",
+      "FISH",
+      "POOL",
+      "BEACH",
+      "SKIM",
+      "DUNE"
+    ]
+  },
+  "medium": {
+    "words": [
+      "SUNSET",
+      "SHELLS",
+      "COOLER",
+      "SWIMSUIT",
+      "TOWELS",
+      "WETSUIT",
+      "BOARDER",
+      "SANDALS"
+    ]
+  },
+  "hard": {
+    "words": [
+      "SUNBATHING",
+      "SANDCASTLE",
+      "KAYAKING",
+      "SNORKELING",
+      "SURFBOARD",
+      "UNDERWATER",
+      "SEASIDE",
+      "BREEZE",
+      "LIFEGUARD"
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12042026-E",
+    "generatedAt": "2026-12-04T01:19:35.747Z",
+    "groups": [
+      {
+        "name": "Red Things",
+        "items": [
+          "strawberry",
+          "apple",
+          "rose",
+          "cherry"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Furry Pets",
+        "items": [
+          "cat",
+          "dog",
+          "hamster",
+          "rabbit"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Wearable Items",
+        "items": [
+          "hat",
+          "scarf",
+          "gloves",
+          "boots"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Kitchen Essentials",
+        "items": [
+          "spoon",
+          "pan",
+          "bowl",
+          "mug"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Fresh, kid-friendly easy connections puzzle. Each group has a clear, concrete theme."
+  },
+  "medium": {
+    "id": "12042026-M",
+    "generatedAt": "2026-12-04T01:19:35.747Z",
+    "groups": [
+      {
+        "name": "Common Compound Words",
+        "items": [
+          "raincoat",
+          "teapot",
+          "sunflower",
+          "butterfly"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Weather Descriptions",
+        "items": [
+          "cloudy",
+          "rainy",
+          "sunny",
+          "windy"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Holdable Objects",
+        "items": [
+          "basket",
+          "ball",
+          "book",
+          "globe"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Cooking Actions",
+        "items": [
+          "stir",
+          "slice",
+          "peel",
+          "whisk"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Medium: simple wordplay and recognizable compound words. Some words may tempt you to place them in a neighboring group, but they belong in their listed group."
+  },
+  "hard": {
+    "id": "12042026-H",
+    "generatedAt": "2026-12-04T01:19:35.747Z",
+    "groups": [
+      {
+        "name": "Polysemes (two meanings)",
+        "items": [
+          "bank",
+          "crane",
+          "bark",
+          "rock"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Heteronyms (same spelling, different pronunciations)",
+        "items": [
+          "lead",
+          "read",
+          "wind",
+          "tear"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Noun-Verb Overlaps",
+        "items": [
+          "play",
+          "train",
+          "cook",
+          "paint"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Abstract Qualities",
+        "items": [
+          "hope",
+          "trust",
+          "bravery",
+          "patience"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Hard: abstract connections and tricky wordplay. There are deliberate cross-over temptations where some words could seem to fit another group, but each item belongs only to its designated group."
+  }
+}

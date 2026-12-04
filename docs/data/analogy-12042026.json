@@ -1,0 +1,41 @@
+{
+  "date": "12042026",
+  "levels": {
+    "easy": [
+      {
+        "q": "circle : wheel ::",
+        "choices": [
+          "triangle : pizza",
+          "cube : box",
+          "square : table",
+          "rectangle : door"
+        ],
+        "answer": 3
+      }
+    ],
+    "medium": [
+      {
+        "q": "wheel : car ::",
+        "choices": [
+          "window : house",
+          "door : car",
+          "foot : leg",
+          "wing : bird"
+        ],
+        "answer": 2
+      }
+    ],
+    "hard": [
+      {
+        "q": "5 : 10 ::",
+        "choices": [
+          "3 : 6",
+          "4 : 8",
+          "6 : 12",
+          "2 : 5"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+}

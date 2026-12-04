@@ -1,0 +1,19 @@
+{
+  "easy": "HOOP",
+  "medium": "PLANT",
+  "hard": "CIPHER",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "A round ring used in games."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "A living thing that makes food from sunlight."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A secret code used to hide messages."
+    }
+  }
+}

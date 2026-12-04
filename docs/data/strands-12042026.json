@@ -1,0 +1,40 @@
+{
+  "theme": "clothes",
+  "easy": {
+    "words": [
+      "HAT",
+      "SHOE",
+      "BAG",
+      "COAT",
+      "VEST",
+      "JUMP",
+      "TIE",
+      "TOP"
+    ]
+  },
+  "medium": {
+    "words": [
+      "JACKET",
+      "DRESS",
+      "PULLOVER",
+      "SANDAL",
+      "SHORTS",
+      "SWEATER",
+      "SLACKS",
+      "BLOUSE"
+    ]
+  },
+  "hard": {
+    "words": [
+      "BLOOMERS",
+      "BODYSUIT",
+      "PINAFORE",
+      "OVERCOAT",
+      "JUMPSUIT",
+      "CARDIGAN",
+      "KIMONO",
+      "RAINCOAT",
+      "LEGWARMER"
+    ]
+  }
+}

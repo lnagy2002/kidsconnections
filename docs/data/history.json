@@ -467,7 +467,8 @@
     "LICE",
     "GRUB",
     "ANTY",
-    "SKIM"
+    "SKIM",
+    "TIE"
   ],
   "medium": [
     "MYSTIC",
@@ -990,7 +991,11 @@
     "SWIMSUIT",
     "TOWELS",
     "WETSUIT",
-    "BOARDER"
+    "BOARDER",
+    "DRESS",
+    "SANDAL",
+    "SHORTS",
+    "SLACKS"
   ],
   "hard": [
     "EXEMPLARY",
@@ -1522,6 +1527,14 @@
     "UNDERWATER",
     "SEASIDE",
     "BREEZE",
-    "LIFEGUARD"
+    "LIFEGUARD",
+    "BLOOMERS",
+    "BODYSUIT",
+    "OVERCOAT",
+    "JUMPSUIT",
+    "CARDIGAN",
+    "KIMONO",
+    "RAINCOAT",
+    "LEGWARMER"
   ]
 }

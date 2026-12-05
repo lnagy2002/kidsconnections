@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12052026-E",
+    "generatedAt": "2026-12-05T08:12:53.974Z",
+    "groups": [
+      {
+        "name": "Red Things",
+        "items": [
+          "apple",
+          "cherry",
+          "rose",
+          "strawberry"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Round Things",
+        "items": [
+          "ball",
+          "coin",
+          "moon",
+          "pie"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things You Wear on Your Feet",
+        "items": [
+          "shoe",
+          "sock",
+          "boot",
+          "sandal"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Buzzing Insects",
+        "items": [
+          "bee",
+          "hornet",
+          "mosquito",
+          "wasp"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Fresh, kid-friendly Connections-style puzzles for 12052026. Easy level with concrete, visual groups."
+  },
+  "medium": {
+    "id": "12052026-M",
+    "generatedAt": "2026-12-05T08:12:53.974Z",
+    "groups": [
+      {
+        "name": "Hand-Word Pairs",
+        "items": [
+          "book",
+          "shake",
+          "print",
+          "wave"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Sun-Word Pairs",
+        "items": [
+          "flower",
+          "beam",
+          "rise",
+          "set"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Water Word Pairs",
+        "items": [
+          "bottle",
+          "proof",
+          "melon",
+          "park"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Noun-Verbs that Are Different Words",
+        "items": [
+          "duck",
+          "crane",
+          "seal",
+          "bat"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Medium puzzle with simple compound-word connections and a few tempting misfits to test attention."
+  },
+  "hard": {
+    "id": "12052026-H",
+    "generatedAt": "2026-12-05T08:12:53.974Z",
+    "groups": [
+      {
+        "name": "Heteronyms (same spelling, different meanings)",
+        "items": [
+          "lead",
+          "wind",
+          "bow",
+          "read"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Hot Drinks",
+        "items": [
+          "tea",
+          "coffee",
+          "milk",
+          "cider"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Words That Read Backwards as Other Words",
+        "items": [
+          "live",
+          "pots",
+          "drawer",
+          "stun"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Four-Letter Animals",
+        "items": [
+          "bear",
+          "hare",
+          "lion",
+          "wolf"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Hard puzzle emphasizes abstract wordplay and multi-meaning words in kid-friendly form."
+  }
+}

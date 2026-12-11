@@ -50,7 +50,8 @@
     "pebble : boulder :: fish : whale",
     "small : big :: tiny : huge",
     "circle : wheel :: rectangle : door",
-    "cat : kitten :: horse : foal"
+    "cat : kitten :: horse : foal",
+    "cat : kitten :: lion : cub"
   ],
   "medium": [
     "apple : fruit :: screwdriver : tool",
@@ -103,7 +104,8 @@
     "wallet : money :: jar : fruit",
     "broom : sweep :: paintbrush : draw",
     "wheel : car :: foot : leg",
-    "wheel : car :: tire : bicycle"
+    "wheel : car :: tire : bicycle",
+    "thermometer : temperature :: clock : hour"
   ],
   "hard": [
     "happy : unhappy :: kind : unkind",
@@ -156,6 +158,7 @@
     "hexagon : 6 sides :: octagon : 8 corners",
     "surgeon : scalpel :: artist : palette",
     "5 : 10 :: 6 : 12",
-    "happy : unhappy :: clean : dirty"
+    "happy : unhappy :: clean : dirty",
+    "surgeon : scalpel :: musician : instrument"
   ]
 }

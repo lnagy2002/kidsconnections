@@ -5,34 +5,34 @@
       {
         "q": "cat : kitten ::",
         "choices": [
-          "horse : foal",
-          "car : garage",
-          "tree : leaf",
-          "bird : nest"
+          "lion : cub",
+          "fish : ocean",
+          "bird : nest",
+          "dog : bark"
         ],
         "answer": 0
       }
     ],
     "medium": [
       {
-        "q": "wheel : car ::",
+        "q": "thermometer : temperature ::",
         "choices": [
-          "key : door",
-          "tire : bicycle",
-          "string : guitar",
-          "leaf : tree"
+          "ruler : distance",
+          "guitar : music",
+          "clock : hour",
+          "basket : fruit"
         ],
-        "answer": 1
+        "answer": 2
       }
     ],
     "hard": [
       {
-        "q": "happy : unhappy ::",
+        "q": "surgeon : scalpel ::",
         "choices": [
-          "kind : polite",
-          "bright : dim",
-          "clean : dirty",
-          "safe : dangerous"
+          "artist : canvas",
+          "painter : brush",
+          "musician : instrument",
+          "chef : stove"
         ],
         "answer": 2
       }

@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12112026-E",
+    "generatedAt": "2026-12-11T16:25:51.551Z",
+    "groups": [
+      {
+        "name": "Round Things",
+        "items": [
+          "Ball",
+          "Moon",
+          "Coin",
+          "Pizza"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Tasty Bites",
+        "items": [
+          "Apple",
+          "Banana",
+          "Carrot",
+          "Bread"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Pets You Know",
+        "items": [
+          "Dog",
+          "Cat",
+          "Fish",
+          "Hamster"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things That Fly",
+        "items": [
+          "Kite",
+          "Balloon",
+          "Plane",
+          "Helicopter"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Fresh 4x4 easy puzzles. Group themes are concrete and visual; all items are kid-friendly."
+  },
+  "medium": {
+    "id": "12112026-M",
+    "generatedAt": "2026-12-11T16:25:51.551Z",
+    "groups": [
+      {
+        "name": "Compound Word Pairs",
+        "items": [
+          "Rainbow",
+          "Sunflower",
+          "Bookcase",
+          "Toothbrush"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Two-Meaning Words",
+        "items": [
+          "Duck",
+          "Bank",
+          "Spring",
+          "Watch"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Color-Name Words",
+        "items": [
+          "Orange",
+          "Lime",
+          "Olive",
+          "Plum"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Animals That Are Also Things",
+        "items": [
+          "Crane",
+          "Seal",
+          "Bear",
+          "Bat"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Fresh medium puzzles with light wordplay. Cross-over temptations help kids think carefully about group membership."
+  },
+  "hard": {
+    "id": "12112026-H",
+    "generatedAt": "2026-12-11T16:25:51.551Z",
+    "groups": [
+      {
+        "name": "Words with Multiple Meanings (Different Senses)",
+        "items": [
+          "Bark",
+          "Row",
+          "Plant",
+          "Mint"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Noun-Verb Pairs",
+        "items": [
+          "Park",
+          "Match",
+          "Drive",
+          "Spark"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Silent-Word Group (Initial Silent Sound)",
+        "items": [
+          "Knot",
+          "Knock",
+          "Knight",
+          "Know"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Heteronym Set (Same Spelling, Different Pronunciation)",
+        "items": [
+          "Lead",
+          "Bass",
+          "Tear",
+          "Bow"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Fresh hard puzzles with abstract connections and words that shift meaning or pronunciation. Includes deliberate cross-over temptations."
+  }
+}

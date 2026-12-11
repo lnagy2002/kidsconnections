@@ -468,7 +468,10 @@
     "GRUB",
     "ANTY",
     "SKIM",
-    "TIE"
+    "TIE",
+    "JOY",
+    "EVE",
+    "CARD"
   ],
   "medium": [
     "MYSTIC",
@@ -995,7 +998,11 @@
     "DRESS",
     "SANDAL",
     "SHORTS",
-    "SLACKS"
+    "SLACKS",
+    "WISHES",
+    "CELEBRATE",
+    "FAMILY",
+    "CAROLS"
   ],
   "hard": [
     "EXEMPLARY",
@@ -1535,6 +1542,13 @@
     "CARDIGAN",
     "KIMONO",
     "RAINCOAT",
-    "LEGWARMER"
+    "LEGWARMER",
+    "FIREWORKS",
+    "HANNUKAH",
+    "THANKSGIVING",
+    "NEWYEAR",
+    "JULYFOURTH",
+    "SAINTNICK",
+    "VALENTINE"
   ]
 }

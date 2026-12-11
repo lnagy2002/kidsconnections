@@ -1,0 +1,40 @@
+{
+  "theme": "holidays",
+  "easy": {
+    "words": [
+      "FEST",
+      "JOY",
+      "GIFT",
+      "SNOW",
+      "EVE",
+      "CANDY",
+      "CARD",
+      "MERRY"
+    ]
+  },
+  "medium": {
+    "words": [
+      "HOLIDAY",
+      "WINTER",
+      "GATHER",
+      "SPIRIT",
+      "WISHES",
+      "CELEBRATE",
+      "FAMILY",
+      "CAROLS"
+    ]
+  },
+  "hard": {
+    "words": [
+      "CELEBRATION",
+      "TRADITIONAL",
+      "FIREWORKS",
+      "HANNUKAH",
+      "THANKSGIVING",
+      "NEWYEAR",
+      "JULYFOURTH",
+      "SAINTNICK",
+      "VALENTINE"
+    ]
+  }
+}

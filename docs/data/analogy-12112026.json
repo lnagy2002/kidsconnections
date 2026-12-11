@@ -1,0 +1,41 @@
+{
+  "date": "12112026",
+  "levels": {
+    "easy": [
+      {
+        "q": "cat : kitten ::",
+        "choices": [
+          "horse : foal",
+          "car : garage",
+          "tree : leaf",
+          "bird : nest"
+        ],
+        "answer": 0
+      }
+    ],
+    "medium": [
+      {
+        "q": "wheel : car ::",
+        "choices": [
+          "key : door",
+          "tire : bicycle",
+          "string : guitar",
+          "leaf : tree"
+        ],
+        "answer": 1
+      }
+    ],
+    "hard": [
+      {
+        "q": "happy : unhappy ::",
+        "choices": [
+          "kind : polite",
+          "bright : dim",
+          "clean : dirty",
+          "safe : dangerous"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+}

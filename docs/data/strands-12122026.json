@@ -1,0 +1,40 @@
+{
+  "theme": "art and colors",
+  "easy": {
+    "words": [
+      "ART",
+      "INK",
+      "GOLD",
+      "BLUE",
+      "PINK",
+      "GRAY",
+      "CHAR",
+      "CRAY"
+    ]
+  },
+  "medium": {
+    "words": [
+      "COLOR",
+      "PAINT",
+      "SKETCH",
+      "BRUSH",
+      "CANVAS",
+      "TINTED",
+      "SHADES",
+      "PORTRAIT"
+    ]
+  },
+  "hard": {
+    "words": [
+      "ILLUMINATE",
+      "PAINTERS",
+      "COMPOSITION",
+      "MOSAICING",
+      "SPECTRUMS",
+      "COLLAGE",
+      "ABSTRACTS",
+      "CHROMATIC",
+      "CONTRASTS"
+    ]
+  }
+}

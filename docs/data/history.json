@@ -471,7 +471,11 @@
     "TIE",
     "JOY",
     "EVE",
-    "CARD"
+    "CARD",
+    "PINK",
+    "GRAY",
+    "CHAR",
+    "CRAY"
   ],
   "medium": [
     "MYSTIC",
@@ -1002,7 +1006,13 @@
     "WISHES",
     "CELEBRATE",
     "FAMILY",
-    "CAROLS"
+    "CAROLS",
+    "COLOR",
+    "SKETCH",
+    "BRUSH",
+    "TINTED",
+    "SHADES",
+    "PORTRAIT"
   ],
   "hard": [
     "EXEMPLARY",
@@ -1549,6 +1559,14 @@
     "NEWYEAR",
     "JULYFOURTH",
     "SAINTNICK",
-    "VALENTINE"
+    "VALENTINE",
+    "ILLUMINATE",
+    "PAINTERS",
+    "COMPOSITION",
+    "MOSAICING",
+    "SPECTRUMS",
+    "ABSTRACTS",
+    "CHROMATIC",
+    "CONTRASTS"
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "date": "12122026",
+  "levels": {
+    "easy": [
+      {
+        "q": "car : garage ::",
+        "choices": [
+          "bike : shed",
+          "book : library",
+          "pen : pencil case",
+          "toy : box"
+        ],
+        "answer": 1
+      }
+    ],
+    "medium": [
+      {
+        "q": "broom : sweep ::",
+        "choices": [
+          "spoon : stir",
+          "knife : cut",
+          "torch : light",
+          "pen : draw"
+        ],
+        "answer": 1
+      }
+    ],
+    "hard": [
+      {
+        "q": "rapid : fast ::",
+        "choices": [
+          "quick : speedy",
+          "tired : sleepy",
+          "old : new",
+          "bright : shining"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

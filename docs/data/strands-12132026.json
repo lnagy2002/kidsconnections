@@ -1,0 +1,40 @@
+{
+  "theme": "the house",
+  "easy": {
+    "words": [
+      "HUT",
+      "FAN",
+      "BED",
+      "POT",
+      "ROOM",
+      "DOOR",
+      "KITCH",
+      "FLOOR"
+    ]
+  },
+  "medium": {
+    "words": [
+      "GARAGE",
+      "CLOSET",
+      "BALCONY",
+      "FURNIT",
+      "WINDOW",
+      "BATHROO",
+      "PATIO",
+      "LIVINGR"
+    ]
+  },
+  "hard": {
+    "words": [
+      "APPLIANCE",
+      "FOUNDATION",
+      "ELECTRICAL",
+      "INTERIOR",
+      "ARCHITECT",
+      "FURNISHED",
+      "CONSTRUCT",
+      "ROOFTOP",
+      "PATIOSIDE"
+    ]
+  }
+}

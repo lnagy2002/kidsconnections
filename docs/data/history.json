@@ -475,7 +475,10 @@
     "PINK",
     "GRAY",
     "CHAR",
-    "CRAY"
+    "CRAY",
+    "HUT",
+    "BED",
+    "KITCH"
   ],
   "medium": [
     "MYSTIC",
@@ -1012,7 +1015,13 @@
     "BRUSH",
     "TINTED",
     "SHADES",
-    "PORTRAIT"
+    "PORTRAIT",
+    "GARAGE",
+    "CLOSET",
+    "FURNIT",
+    "BATHROO",
+    "PATIO",
+    "LIVINGR"
   ],
   "hard": [
     "EXEMPLARY",
@@ -1567,6 +1576,11 @@
     "SPECTRUMS",
     "ABSTRACTS",
     "CHROMATIC",
-    "CONTRASTS"
+    "CONTRASTS",
+    "FOUNDATION",
+    "INTERIOR",
+    "FURNISHED",
+    "ROOFTOP",
+    "PATIOSIDE"
   ]
 }

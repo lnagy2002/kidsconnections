@@ -52,7 +52,8 @@
     "circle : wheel :: rectangle : door",
     "cat : kitten :: horse : foal",
     "cat : kitten :: lion : cub",
-    "car : garage :: book : library"
+    "car : garage :: book : library",
+    "banana : yellow :: cloud : white"
   ],
   "medium": [
     "apple : fruit :: screwdriver : tool",
@@ -107,7 +108,8 @@
     "wheel : car :: foot : leg",
     "wheel : car :: tire : bicycle",
     "thermometer : temperature :: clock : hour",
-    "broom : sweep :: knife : cut"
+    "broom : sweep :: knife : cut",
+    "tadpole : frog :: egg : chicken"
   ],
   "hard": [
     "happy : unhappy :: kind : unkind",
@@ -162,6 +164,7 @@
     "5 : 10 :: 6 : 12",
     "happy : unhappy :: clean : dirty",
     "surgeon : scalpel :: musician : instrument",
-    "rapid : fast :: quick : speedy"
+    "rapid : fast :: quick : speedy",
+    "wolf : pack :: fish : school"
   ]
 }

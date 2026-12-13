@@ -1,0 +1,41 @@
+{
+  "date": "12132026",
+  "levels": {
+    "easy": [
+      {
+        "q": "banana : yellow ::",
+        "choices": [
+          "grass : blue",
+          "orange : orange",
+          "sky : green",
+          "cloud : white"
+        ],
+        "answer": 3
+      }
+    ],
+    "medium": [
+      {
+        "q": "tadpole : frog ::",
+        "choices": [
+          "kitten : cat",
+          "leaf : tree",
+          "egg : chicken",
+          "caterpillar : butterfly"
+        ],
+        "answer": 2
+      }
+    ],
+    "hard": [
+      {
+        "q": "wolf : pack ::",
+        "choices": [
+          "chicken : flock",
+          "fish : school",
+          "cat : litter",
+          "lion : troop"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

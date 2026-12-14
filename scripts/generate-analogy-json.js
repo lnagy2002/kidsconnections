@@ -188,7 +188,7 @@ async function askModel(client, { date, need, avoid, mix }) {
   const resp = await client.chat.completions.create({
     model: MODEL,
     response_format: { type: "json_object" },
-    temperature: 0.9,
+    temperature: 1,
     messages: [
       { role: "system", content: system },
       { role: "user", content: user }

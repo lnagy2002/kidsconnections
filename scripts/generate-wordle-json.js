@@ -70,7 +70,7 @@ function loadUsedWords() {
 // ===== Call model once =====
 async function callModel({ system, user }) {
   const resp = await client.chat.completions.create({
-    model: "gpt-5-nano",
+    model: "gpt-6-luna",
     messages: [
       { role: "system", content: system },
       { role: "user", content: user }

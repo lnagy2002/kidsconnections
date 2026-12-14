@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12142026-E",
+    "generatedAt": "2026-12-14T16:25:11.225Z",
+    "groups": [
+      {
+        "name": "Devices with screens",
+        "items": [
+          "tablet",
+          "laptop",
+          "television",
+          "smartphone"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Materials used to build things",
+        "items": [
+          "brick",
+          "plywood",
+          "concrete",
+          "tile"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things in a sewing kit",
+        "items": [
+          "needle",
+          "thread",
+          "thimble",
+          "pincushion"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Circus performers",
+        "items": [
+          "clown",
+          "acrobat",
+          "juggler",
+          "tightrope walker"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete, visual themes with distinct sets of items."
+  },
+  "medium": {
+    "id": "12142026-M",
+    "generatedAt": "2026-12-14T16:25:11.225Z",
+    "groups": [
+      {
+        "name": "Things you can fold",
+        "items": [
+          "map",
+          "blanket",
+          "napkin",
+          "paper"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Things you can inflate",
+        "items": [
+          "balloon",
+          "tire",
+          "airbed",
+          "armband"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words with three syllables",
+        "items": [
+          "elephant",
+          "banana",
+          "computer",
+          "telephone"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words ending in the letter Y",
+        "items": [
+          "valley",
+          "donkey",
+          "hockey",
+          "chimney"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "The word-pattern groups are intended as near-miss clues; check the exact spelling and syllable count."
+  },
+  "hard": {
+    "id": "12142026-H",
+    "generatedAt": "2026-12-14T16:25:11.225Z",
+    "groups": [
+      {
+        "name": "Things you can make",
+        "items": [
+          "choice",
+          "effort",
+          "mess",
+          "progress"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Things you can lose",
+        "items": [
+          "temper",
+          "balance",
+          "sleep",
+          "track"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Things you can raise",
+        "items": [
+          "eyebrows",
+          "funds",
+          "stakes",
+          "voice"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Things you can set",
+        "items": [
+          "pace",
+          "limit",
+          "timer",
+          "example"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "The connections rely on familiar phrases. Some items may suggest other expressions, but each group is keyed to its common phrase."
+  }
+}

@@ -101,7 +101,7 @@ For Medium/Hard, ensure there is some "cross-over temptation" (words that *seem*
 
   // 3. Call AI
   const resp = await client.chat.completions.create({
-    model: "gpt-5-nano", // Ensure this model supports response_format, otherwise use gpt-4o or gpt-3.5-turbo-1106
+    model: "gpt-6-luna", // Ensure this model supports response_format, otherwise use gpt-4o or gpt-3.5-turbo-1106
     messages: [
       { role: "system", content: system },
       { role: "user", content: user }

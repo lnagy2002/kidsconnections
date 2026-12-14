@@ -17,7 +17,7 @@ const LEVELS = ["easy", "medium", "hard"];
 const COUNT = 1;           // one daily question per level (the game shows 1)
 const MIN_QUESTIONS = 1;   // fewer than this fails the run, so the game falls back to yesterday's file
 const MAX_ATTEMPTS = 5;
-const MODEL = process.env.OPENAI_MODEL || "gpt-4o-mini";
+const MODEL = process.env.OPENAI_MODEL || "gpt-6-luna";
 
 const AGES = { easy: "ages 6–8", medium: "ages 8–10", hard: "ages 10–12" };
 

@@ -1,0 +1,41 @@
+{
+  "date": "12142026",
+  "levels": {
+    "easy": [
+      {
+        "q": "foal : horse ::",
+        "choices": [
+          "horse : stable",
+          "horse : neigh",
+          "piglet : pig",
+          "horse : saddle"
+        ],
+        "answer": 2
+      }
+    ],
+    "medium": [
+      {
+        "q": "arduous : difficult ::",
+        "choices": [
+          "bird : beak",
+          "scarce : rare",
+          "nest : branch",
+          "flock : fly"
+        ],
+        "answer": 1
+      }
+    ],
+    "hard": [
+      {
+        "q": "perilous : dangerous ::",
+        "choices": [
+          "bird : feather",
+          "nest : branch",
+          "obsolete : outdated",
+          "beak : peck"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+}

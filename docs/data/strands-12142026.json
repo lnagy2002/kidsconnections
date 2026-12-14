@@ -1,0 +1,40 @@
+{
+  "theme": "pets",
+  "easy": {
+    "words": [
+      "CAT",
+      "DOG",
+      "PET",
+      "RAT",
+      "HAMSTER",
+      "PUP",
+      "BIRD",
+      "PIG"
+    ]
+  },
+  "medium": {
+    "words": [
+      "PUPPY",
+      "KITTY",
+      "BUNNY",
+      "PARROT",
+      "TURTLE",
+      "GERBIL",
+      "HEDGEHOG",
+      "LIZARD"
+    ]
+  },
+  "hard": {
+    "words": [
+      "CATFISH",
+      "SHEPHERD",
+      "SNAKEHEAD",
+      "BIRDBRAIN",
+      "GOLDENRETR",
+      "CHOWCHOW",
+      "RABBITRY",
+      "HOUNDSTAG",
+      "SQUIRREL"
+    ]
+  }
+}

@@ -478,7 +478,8 @@
     "CRAY",
     "HUT",
     "BED",
-    "KITCH"
+    "KITCH",
+    "HAMSTER"
   ],
   "medium": [
     "MYSTIC",
@@ -1021,7 +1022,10 @@
     "FURNIT",
     "BATHROO",
     "PATIO",
-    "LIVINGR"
+    "LIVINGR",
+    "PUPPY",
+    "KITTY",
+    "GERBIL"
   ],
   "hard": [
     "EXEMPLARY",
@@ -1581,6 +1585,13 @@
     "INTERIOR",
     "FURNISHED",
     "ROOFTOP",
-    "PATIOSIDE"
+    "PATIOSIDE",
+    "CATFISH",
+    "SNAKEHEAD",
+    "BIRDBRAIN",
+    "GOLDENRETR",
+    "CHOWCHOW",
+    "RABBITRY",
+    "HOUNDSTAG"
   ]
 }

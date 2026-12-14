@@ -81,7 +81,7 @@ Return fresh, school-safe riddles.`;
 
   // Chat Completions style (compatible with official SDK)
   const resp = await client.chat.completions.create({
-    model: "gpt-5-nano",
+    model: "gpt-6-luna",
     messages: [
       { role: "system", content: system },
       { role: "user", content: user }

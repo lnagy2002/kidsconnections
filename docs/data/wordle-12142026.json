@@ -1,0 +1,19 @@
+{
+  "easy": "LAMP",
+  "medium": "SHELL",
+  "hard": "BUTTON",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "A light you can turn on to brighten a room."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "A hard outer covering found on some animals."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A small piece you press to make something work."
+    }
+  }
+}

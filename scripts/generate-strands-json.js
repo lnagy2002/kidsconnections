@@ -14,7 +14,7 @@ const HISTORY_FILE = path.join(OUT_DIR, "history.json");
 const COUNTS = { easy: 8, medium: 8, hard: 9 };
 const LEVELS = ["easy", "medium", "hard"];
 
-const MODEL = process.env.OPENAI_MODEL || "gpt-4o-mini";
+const MODEL = process.env.OPENAI_MODEL || "gpt-6-luna";
 const TEMPERATURE = 1.0; // more variety; the model otherwise keeps suggesting the same few hundred words
 const TOP_P = 0.95;
 

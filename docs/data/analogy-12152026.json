@@ -1,0 +1,41 @@
+{
+  "date": "12152026",
+  "levels": {
+    "easy": [
+      {
+        "q": "nose : smell ::",
+        "choices": [
+          "fox : den",
+          "tongue : taste",
+          "rain : boots",
+          "pencil : paper"
+        ],
+        "answer": 1
+      }
+    ],
+    "medium": [
+      {
+        "q": "scale : weight ::",
+        "choices": [
+          "autumn : leaves fall",
+          "museum : view art",
+          "measuring cup : volume",
+          "pencil : draw"
+        ],
+        "answer": 2
+      }
+    ],
+    "hard": [
+      {
+        "q": "elated : joyful ::",
+        "choices": [
+          "surgeon : scalpel",
+          "weary : tired",
+          "pentagon : 5 sides",
+          "artist : canvas"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

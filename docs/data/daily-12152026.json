@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12152026-E",
+    "generatedAt": "2026-12-15T19:44:31.525Z",
+    "groups": [
+      {
+        "name": "Bathroom objects",
+        "items": [
+          "bathtub",
+          "mirror",
+          "towel",
+          "toothbrush"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Picnic gear",
+        "items": [
+          "cooler",
+          "paper plate",
+          "picnic basket",
+          "napkin"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Camping gear",
+        "items": [
+          "tent",
+          "sleeping bag",
+          "lantern",
+          "compass"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Painting supplies",
+        "items": [
+          "easel",
+          "canvas",
+          "palette",
+          "paintbrush"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete, visual groups with no repeated items."
+  },
+  "medium": {
+    "id": "12152026-M",
+    "generatedAt": "2026-12-15T19:44:31.525Z",
+    "groups": [
+      {
+        "name": "U.S. states that are also given names",
+        "items": [
+          "Georgia",
+          "Virginia",
+          "Dakota",
+          "Montana"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Things found on a theater stage",
+        "items": [
+          "backdrop",
+          "footlights",
+          "balcony",
+          "curtain"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Aquarium contents or equipment",
+        "items": [
+          "gravel",
+          "filter",
+          "bubbler",
+          "seaweed"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Items for mailing a letter",
+        "items": [
+          "envelope",
+          "stamp",
+          "address label",
+          "mailbox"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "The state names may also read as personal names; each item has one intended group."
+  },
+  "hard": {
+    "id": "12152026-H",
+    "generatedAt": "2026-12-15T19:44:31.525Z",
+    "groups": [
+      {
+        "name": "Greek letters",
+        "items": [
+          "alpha",
+          "beta",
+          "gamma",
+          "omega"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Elements of a story",
+        "items": [
+          "character",
+          "setting",
+          "plot",
+          "conflict"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Features that may appear on a map",
+        "items": [
+          "legend",
+          "scale",
+          "border",
+          "route"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Things passed down through generations",
+        "items": [
+          "tradition",
+          "surname",
+          "recipe",
+          "heirloom"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Words such as “legend,” “character,” and “scale” can suggest other meanings, but each fits one intended category here."
+  }
+}

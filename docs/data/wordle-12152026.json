@@ -1,0 +1,19 @@
+{
+  "easy": "MOTH",
+  "medium": "FROST",
+  "hard": "POCKET",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "A small insect that often flies at night."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "A thin layer of ice that forms on cold surfaces."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A small pouch sewn into clothing for carrying things."
+    }
+  }
+}

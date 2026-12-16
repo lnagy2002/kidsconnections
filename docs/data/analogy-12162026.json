@@ -1,0 +1,41 @@
+{
+  "date": "12162026",
+  "levels": {
+    "easy": [
+      {
+        "q": "drizzle : downpour ::",
+        "choices": [
+          "cloud : rain",
+          "breeze : gale",
+          "sun : sky",
+          "umbrella : rain"
+        ],
+        "answer": 1
+      }
+    ],
+    "medium": [
+      {
+        "q": "summer : thunderstorms ::",
+        "choices": [
+          "wheel : car",
+          "winter : frost forms",
+          "thermometer : measure temperature",
+          "petal : flower"
+        ],
+        "answer": 1
+      }
+    ],
+    "hard": [
+      {
+        "q": "metal : rust ::",
+        "choices": [
+          "surgeon : scalpel",
+          "wax : melt",
+          "barometer : pressure",
+          "cool : cold"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

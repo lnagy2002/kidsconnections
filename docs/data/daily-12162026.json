@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12162026-E",
+    "generatedAt": "2026-12-16T11:51:28.305Z",
+    "groups": [
+      {
+        "name": "Things with a spout",
+        "items": [
+          "teapot",
+          "watering can",
+          "pitcher",
+          "kettle"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Objects that measure time",
+        "items": [
+          "hourglass",
+          "stopwatch",
+          "sundial",
+          "wall clock"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things with hinges",
+        "items": [
+          "gate",
+          "cabinet",
+          "treasure chest",
+          "briefcase"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things with a dial",
+        "items": [
+          "radio",
+          "thermostat",
+          "compass",
+          "bathroom scale"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete object features make these groups visual and approachable."
+  },
+  "medium": {
+    "id": "12162026-M",
+    "generatedAt": "2026-12-16T11:51:28.305Z",
+    "groups": [
+      {
+        "name": "Compound words ending in “print”",
+        "items": [
+          "footprint",
+          "fingerprint",
+          "handprint",
+          "blueprint"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words that spell another word backward",
+        "items": [
+          "live",
+          "stop",
+          "stressed",
+          "drawer"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words that become another word when their first letter is removed",
+        "items": [
+          "plate",
+          "smile",
+          "braid",
+          "scare"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Compound words ending in “side”",
+        "items": [
+          "hillside",
+          "seaside",
+          "bedside",
+          "riverside"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Word parts and transformations provide a little extra challenge; look out for tempting overlaps in spelling."
+  },
+  "hard": {
+    "id": "12162026-H",
+    "generatedAt": "2026-12-16T11:51:28.305Z",
+    "groups": [
+      {
+        "name": "Complete the phrase “break the ___”",
+        "items": [
+          "ice",
+          "record",
+          "promise",
+          "silence"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Complete the phrase “cold ___”",
+        "items": [
+          "shoulder",
+          "feet",
+          "snap",
+          "turkey"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Complete the phrase “piece of ___”",
+        "items": [
+          "cake",
+          "mind",
+          "work",
+          "land"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Complete the phrase “long ___”",
+        "items": [
+          "shot",
+          "face",
+          "story",
+          "weekend"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "These phrase links can be easy to miss, and a few words may suggest other familiar expressions."
+  }
+}

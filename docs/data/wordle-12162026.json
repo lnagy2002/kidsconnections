@@ -1,0 +1,19 @@
+{
+  "easy": "KITE",
+  "medium": "SPOON",
+  "hard": "LADDER",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "A light toy that flies on a string."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "A tool used for eating soup."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A set of steps used to climb up or down."
+    }
+  }
+}

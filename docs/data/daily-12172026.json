@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12172026-E",
+    "generatedAt": "2026-12-17T06:21:35.745Z",
+    "groups": [
+      {
+        "name": "Things for a day at the beach",
+        "items": [
+          "seashell",
+          "sandcastle",
+          "bucket",
+          "beach towel"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Flower names",
+        "items": [
+          "tulip",
+          "daisy",
+          "poppy",
+          "marigold"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Items in a clinic",
+        "items": [
+          "stethoscope",
+          "bandage",
+          "clipboard",
+          "tongue depressor"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Farm buildings",
+        "items": [
+          "barn",
+          "silo",
+          "stable",
+          "henhouse"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete themes with distinct items."
+  },
+  "medium": {
+    "id": "12172026-M",
+    "generatedAt": "2026-12-17T06:21:35.745Z",
+    "groups": [
+      {
+        "name": "Words whose letters go in alphabetical order",
+        "items": [
+          "almost",
+          "biopsy",
+          "effort",
+          "ghost"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words with two vowels side by side",
+        "items": [
+          "boat",
+          "field",
+          "coast",
+          "niece"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Nouns with irregular plurals",
+        "items": [
+          "child",
+          "mouse",
+          "tooth",
+          "person"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words that rhyme with “train”",
+        "items": [
+          "chain",
+          "brain",
+          "grain",
+          "plain"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "“Mouse” may suggest an animal category, but here it belongs by its irregular plural form."
+  },
+  "hard": {
+    "id": "12172026-H",
+    "generatedAt": "2026-12-17T06:21:35.745Z",
+    "groups": [
+      {
+        "name": "Signals that can warn of danger",
+        "items": [
+          "siren",
+          "alarm",
+          "flare",
+          "smoke"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Things that can serve as evidence",
+        "items": [
+          "receipt",
+          "fingerprint",
+          "photograph",
+          "witness"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Things that can mark an edge",
+        "items": [
+          "fence",
+          "curb",
+          "border",
+          "rope"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Ways to show agreement",
+        "items": [
+          "nod",
+          "handshake",
+          "thumbs-up",
+          "assent"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Some items may suggest nearby ideas—for example, a flare can be a signal—but each group is based on its stated connection."
+  }
+}

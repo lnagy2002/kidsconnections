@@ -1,0 +1,41 @@
+{
+  "date": "12172026",
+  "levels": {
+    "easy": [
+      {
+        "q": "pigeon : coo ::",
+        "choices": [
+          "rain : coat",
+          "horse : neigh",
+          "bread : bake",
+          "train : station"
+        ],
+        "answer": 1
+      }
+    ],
+    "medium": [
+      {
+        "q": "taxi : fleet ::",
+        "choices": [
+          "road : travel",
+          "soldier : army",
+          "car : drive",
+          "ticket : bus"
+        ],
+        "answer": 1
+      }
+    ],
+    "hard": [
+      {
+        "q": "pentagon : 5 sides ::",
+        "choices": [
+          "circle : roll",
+          "pentagon : point",
+          "rhombus : 4 sides",
+          "cube : box"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+}

@@ -56,7 +56,8 @@
     "banana : yellow :: cloud : white",
     "foal : horse :: piglet : pig",
     "nose : smell :: tongue : taste",
-    "drizzle : downpour :: breeze : gale"
+    "drizzle : downpour :: breeze : gale",
+    "pigeon : coo :: horse : neigh"
   ],
   "medium": [
     "apple : fruit :: screwdriver : tool",
@@ -115,7 +116,8 @@
     "tadpole : frog :: egg : chicken",
     "arduous : difficult :: scarce : rare",
     "scale : weight :: measuring cup : volume",
-    "summer : thunderstorms :: winter : frost forms"
+    "summer : thunderstorms :: winter : frost forms",
+    "taxi : fleet :: soldier : army"
   ],
   "hard": [
     "happy : unhappy :: kind : unkind",
@@ -174,6 +176,7 @@
     "wolf : pack :: fish : school",
     "perilous : dangerous :: obsolete : outdated",
     "elated : joyful :: weary : tired",
-    "metal : rust :: wax : melt"
+    "metal : rust :: wax : melt",
+    "pentagon : 5 sides :: rhombus : 4 sides"
   ]
 }

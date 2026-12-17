@@ -1,0 +1,19 @@
+{
+  "easy": "KITE",
+  "medium": "SHEEP",
+  "hard": "GARDEN",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "A toy that flies in the wind on a string."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "An animal with thick wool that says baa."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A place where people grow flowers or vegetables."
+    }
+  }
+}

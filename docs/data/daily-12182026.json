@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12182026-E",
+    "generatedAt": "2026-12-18T05:44:37.341Z",
+    "groups": [
+      {
+        "name": "Parts of a tree",
+        "items": [
+          "leaf",
+          "bark",
+          "branch",
+          "trunk"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things that grow underground",
+        "items": [
+          "carrot",
+          "potato",
+          "onion",
+          "beet"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things you might wear in winter",
+        "items": [
+          "mittens",
+          "earmuffs",
+          "parka",
+          "galoshes"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Containers with lids",
+        "items": [
+          "jar",
+          "lunchbox",
+          "canister",
+          "thermos"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete categories with distinct items."
+  },
+  "medium": {
+    "id": "12182026-M",
+    "generatedAt": "2026-12-18T05:44:37.341Z",
+    "groups": [
+      {
+        "name": "Words that can follow “tooth”",
+        "items": [
+          "brush",
+          "paste",
+          "ache",
+          "fairy"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words that can follow “key”",
+        "items": [
+          "lime",
+          "hole",
+          "chain",
+          "board"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words ending in “-less”",
+        "items": [
+          "fearless",
+          "harmless",
+          "endless",
+          "spotless"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words that can go before “light”",
+        "items": [
+          "traffic",
+          "candle",
+          "flash",
+          "day"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Phrase links and a spelling pattern create some tempting crossovers."
+  },
+  "hard": {
+    "id": "12182026-H",
+    "generatedAt": "2026-12-18T05:44:37.341Z",
+    "groups": [
+      {
+        "name": "Ways to make a choice",
+        "items": [
+          "compare",
+          "rank",
+          "vote",
+          "decide"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Words that express uncertainty",
+        "items": [
+          "maybe",
+          "perhaps",
+          "possibly",
+          "unsure"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Parts of a plan",
+        "items": [
+          "goal",
+          "steps",
+          "deadline",
+          "backup"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Words for a point of view",
+        "items": [
+          "stance",
+          "outlook",
+          "perspective",
+          "opinion"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Abstract connections may feel related at first, but each item has one intended group."
+  }
+}

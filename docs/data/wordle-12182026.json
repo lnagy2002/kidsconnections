@@ -1,0 +1,19 @@
+{
+  "easy": "BOOK",
+  "medium": "TIGER",
+  "hard": "PLANET",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "A set of pages with words or pictures to read."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "A large striped cat that lives in the wild."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A large round object that travels around a star."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "date": "12182026",
+  "levels": {
+    "easy": [
+      {
+        "q": "empty : full ::",
+        "choices": [
+          "tent : camp",
+          "rain : cloud",
+          "open : door",
+          "spoon : soup"
+        ],
+        "answer": 2
+      }
+    ],
+    "medium": [
+      {
+        "q": "rain gauge : rainfall ::",
+        "choices": [
+          "wallet : money",
+          "speedometer : speed",
+          "broom : sweep",
+          "tent : sleep"
+        ],
+        "answer": 1
+      }
+    ],
+    "hard": [
+      {
+        "q": "clay : harden ::",
+        "choices": [
+          "pentagon : 5 sides",
+          "ice : cold",
+          "paint : dry",
+          "ancient : history"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+}

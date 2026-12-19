@@ -1,0 +1,41 @@
+{
+  "date": "12192026",
+  "levels": {
+    "easy": [
+      {
+        "q": "goat : kid ::",
+        "choices": [
+          "duck : pond",
+          "sheep : lamb",
+          "horse : saddle",
+          "bee : honey"
+        ],
+        "answer": 1
+      }
+    ],
+    "medium": [
+      {
+        "q": "trash can : litter ::",
+        "choices": [
+          "driver : bus",
+          "singer : stage",
+          "pencil : paper",
+          "envelope : letter"
+        ],
+        "answer": 3
+      }
+    ],
+    "hard": [
+      {
+        "q": "dim : dark ::",
+        "choices": [
+          "breezy : windy",
+          "wet : dry",
+          "quiet : noisy",
+          "morning : evening"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

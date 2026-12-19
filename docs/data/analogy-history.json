@@ -58,7 +58,8 @@
     "nose : smell :: tongue : taste",
     "drizzle : downpour :: breeze : gale",
     "pigeon : coo :: horse : neigh",
-    "empty : full :: open : door"
+    "empty : full :: open : door",
+    "goat : kid :: sheep : lamb"
   ],
   "medium": [
     "apple : fruit :: screwdriver : tool",
@@ -119,7 +120,8 @@
     "scale : weight :: measuring cup : volume",
     "summer : thunderstorms :: winter : frost forms",
     "taxi : fleet :: soldier : army",
-    "rain gauge : rainfall :: speedometer : speed"
+    "rain gauge : rainfall :: speedometer : speed",
+    "trash can : litter :: envelope : letter"
   ],
   "hard": [
     "happy : unhappy :: kind : unkind",
@@ -180,6 +182,7 @@
     "elated : joyful :: weary : tired",
     "metal : rust :: wax : melt",
     "pentagon : 5 sides :: rhombus : 4 sides",
-    "clay : harden :: paint : dry"
+    "clay : harden :: paint : dry",
+    "dim : dark :: breezy : windy"
   ]
 }

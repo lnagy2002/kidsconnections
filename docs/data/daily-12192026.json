@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12192026-E",
+    "generatedAt": "2026-12-19T05:34:59.671Z",
+    "groups": [
+      {
+        "name": "Devices with a display",
+        "items": [
+          "tablet",
+          "laptop",
+          "television",
+          "smartphone"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things with carrying handles",
+        "items": [
+          "suitcase",
+          "bucket",
+          "lunchbox",
+          "briefcase"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things that stack neatly",
+        "items": [
+          "wooden blocks",
+          "poker chips",
+          "paper cups",
+          "books"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Battery-powered gadgets",
+        "items": [
+          "flashlight",
+          "toy robot",
+          "game controller",
+          "digital camera"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete, familiar objects; each set has a clear visual or practical connection."
+  },
+  "medium": {
+    "id": "12192026-M",
+    "generatedAt": "2026-12-19T05:34:59.671Z",
+    "groups": [
+      {
+        "name": "Words that sound like letter names",
+        "items": [
+          "bee",
+          "sea",
+          "tea",
+          "jay"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words that sound like number names",
+        "items": [
+          "won",
+          "too",
+          "for",
+          "ate"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Gemstones",
+        "items": [
+          "opal",
+          "amethyst",
+          "topaz",
+          "emerald"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Parts of a flower",
+        "items": [
+          "petal",
+          "sepal",
+          "stamen",
+          "pistil"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "The two sound-based sets may tempt solvers to sort by spelling or everyday meaning; listen for the matching letter or number name."
+  },
+  "hard": {
+    "id": "12192026-H",
+    "generatedAt": "2026-12-19T05:34:59.671Z",
+    "groups": [
+      {
+        "name": "Challenges that can be solved",
+        "items": [
+          "equation",
+          "riddle",
+          "mystery",
+          "puzzle"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Formats for arranging information",
+        "items": [
+          "outline",
+          "index",
+          "diagram",
+          "catalog"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Prizes recognizing achievement",
+        "items": [
+          "badge",
+          "medal",
+          "ribbon",
+          "trophy"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Ways a group can reach a choice",
+        "items": [
+          "vote",
+          "ballot",
+          "consensus",
+          "majority"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Some entries may suggest neighboring ideas—for example, an index can look like a math term, and a ballot can be a physical paper—but each set is based on the specific connection named."
+  }
+}

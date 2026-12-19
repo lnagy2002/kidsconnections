@@ -1,0 +1,19 @@
+{
+  "easy": "LAMP",
+  "medium": "TIGER",
+  "hard": "PLANET",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "It gives light in a room."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "This large wild cat has stripes."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "It is a large round object that moves around a star."
+    }
+  }
+}

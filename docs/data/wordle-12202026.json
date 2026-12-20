@@ -1,0 +1,19 @@
+{
+  "easy": "LAMP",
+  "medium": "TIGER",
+  "hard": "CASTLE",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "It gives light in a room."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "This large striped cat lives in the wild."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A large stone home where a king or queen might live."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "date": "12202026",
+  "levels": {
+    "easy": [
+      {
+        "q": "wind : jacket ::",
+        "choices": [
+          "bird : feather",
+          "snow : coat",
+          "bee : hive",
+          "ant : insect"
+        ],
+        "answer": 1
+      }
+    ],
+    "medium": [
+      {
+        "q": "clever : smart ::",
+        "choices": [
+          "larva : beetle",
+          "glad : pleased",
+          "wool : scarf",
+          "spoon : drawer"
+        ],
+        "answer": 1
+      }
+    ],
+    "hard": [
+      {
+        "q": "beekeeper : smoker ::",
+        "choices": [
+          "ice : melt",
+          "dentist : drill",
+          "heptagon : 7 sides",
+          "chef : kitchen"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

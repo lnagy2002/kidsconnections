@@ -59,7 +59,8 @@
     "drizzle : downpour :: breeze : gale",
     "pigeon : coo :: horse : neigh",
     "empty : full :: open : door",
-    "goat : kid :: sheep : lamb"
+    "goat : kid :: sheep : lamb",
+    "wind : jacket :: snow : coat"
   ],
   "medium": [
     "apple : fruit :: screwdriver : tool",
@@ -121,7 +122,8 @@
     "summer : thunderstorms :: winter : frost forms",
     "taxi : fleet :: soldier : army",
     "rain gauge : rainfall :: speedometer : speed",
-    "trash can : litter :: envelope : letter"
+    "trash can : litter :: envelope : letter",
+    "clever : smart :: glad : pleased"
   ],
   "hard": [
     "happy : unhappy :: kind : unkind",
@@ -183,6 +185,7 @@
     "metal : rust :: wax : melt",
     "pentagon : 5 sides :: rhombus : 4 sides",
     "clay : harden :: paint : dry",
-    "dim : dark :: breezy : windy"
+    "dim : dark :: breezy : windy",
+    "beekeeper : smoker :: dentist : drill"
   ]
 }

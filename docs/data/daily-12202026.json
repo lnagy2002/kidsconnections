@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12202026-E",
+    "generatedAt": "2026-12-20T05:28:58.374Z",
+    "groups": [
+      {
+        "name": "Tools for cleaning",
+        "items": [
+          "broom",
+          "mop",
+          "dustpan",
+          "scrub brush"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Kitchen appliances",
+        "items": [
+          "toaster",
+          "blender",
+          "microwave",
+          "refrigerator"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things with a hard outer shell",
+        "items": [
+          "walnut",
+          "clam",
+          "turtle",
+          "egg"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things that fold up for storage",
+        "items": [
+          "umbrella",
+          "map",
+          "card table",
+          "laundry hamper"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "The groups use familiar objects and visible features."
+  },
+  "medium": {
+    "id": "12202026-M",
+    "generatedAt": "2026-12-20T05:28:58.374Z",
+    "groups": [
+      {
+        "name": "Words that rhyme with “cake”",
+        "items": [
+          "snake",
+          "lake",
+          "rake",
+          "shake"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words with doubled consonants",
+        "items": [
+          "rabbit",
+          "mitten",
+          "muffin",
+          "puzzle"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Things that can be inflated",
+        "items": [
+          "balloon",
+          "bicycle tire",
+          "pool float",
+          "air mattress"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Things used to attach paper",
+        "items": [
+          "stapler",
+          "tape",
+          "binder clip",
+          "thumbtack"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Some words invite other associations: “rake” is an object and “snake” is an animal, but that group is sorted by sound."
+  },
+  "hard": {
+    "id": "12202026-H",
+    "generatedAt": "2026-12-20T05:28:58.374Z",
+    "groups": [
+      {
+        "name": "Quantities commonly expressed in degrees",
+        "items": [
+          "angle",
+          "temperature",
+          "latitude",
+          "longitude"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Kinds of content commonly stored as digital files",
+        "items": [
+          "photo",
+          "audio",
+          "video",
+          "text"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Thinking tools for answering a question",
+        "items": [
+          "inference",
+          "estimate",
+          "comparison",
+          "prediction"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Kinds of change over time",
+        "items": [
+          "growth",
+          "decline",
+          "reversal",
+          "transition"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "The connections are more conceptual. “Prediction” may sound related to change over time, but it is grouped as a way of thinking through a question."
+  }
+}

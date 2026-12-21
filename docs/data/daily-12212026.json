@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12212026-E",
+    "generatedAt": "2026-12-21T06:00:54.739Z",
+    "groups": [
+      {
+        "name": "Bathroom fixtures",
+        "items": [
+          "bathtub",
+          "toilet",
+          "sink",
+          "shower"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Landforms",
+        "items": [
+          "canyon",
+          "island",
+          "valley",
+          "peninsula"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Art-making materials",
+        "items": [
+          "easel",
+          "canvas",
+          "clay",
+          "crayon"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things used to send mail",
+        "items": [
+          "envelope",
+          "stamp",
+          "postcard",
+          "mailbox"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete, familiar groups with no repeated items."
+  },
+  "medium": {
+    "id": "12212026-M",
+    "generatedAt": "2026-12-21T06:00:54.739Z",
+    "groups": [
+      {
+        "name": "Tools for measuring distance",
+        "items": [
+          "ruler",
+          "yardstick",
+          "odometer",
+          "caliper"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Instruments for viewing things",
+        "items": [
+          "telescope",
+          "microscope",
+          "binoculars",
+          "periscope"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Parts of a theater production",
+        "items": [
+          "script",
+          "prop",
+          "costume",
+          "backdrop"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Features of a newspaper",
+        "items": [
+          "headline",
+          "byline",
+          "editorial",
+          "crossword"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Some entries may suggest another group at first glance: a script is written, and a crossword is a puzzle, but each fits its group by its role."
+  },
+  "hard": {
+    "id": "12212026-H",
+    "generatedAt": "2026-12-21T06:00:54.739Z",
+    "groups": [
+      {
+        "name": "Things you can make",
+        "items": [
+          "choice",
+          "mistake",
+          "prediction",
+          "discovery"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Things you can keep",
+        "items": [
+          "secret",
+          "promise",
+          "diary",
+          "journal"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Things you can follow",
+        "items": [
+          "trail",
+          "recipe",
+          "clue",
+          "instructions"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Things you can set",
+        "items": [
+          "boundary",
+          "date",
+          "alarm",
+          "limit"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "These groups hinge on common phrases. Some words may suggest nearby ideas, but each is sorted by its strongest intended phrase."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "easy": "KITE",
+  "medium": "CROWN",
+  "hard": "PENCIL",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "A toy that flies in the wind on a string."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "A fancy hat worn by a king or queen."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A tool used for writing or drawing."
+    }
+  }
+}

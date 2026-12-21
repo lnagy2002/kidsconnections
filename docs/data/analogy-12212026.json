@@ -1,0 +1,41 @@
+{
+  "date": "12212026",
+  "levels": {
+    "easy": [
+      {
+        "q": "smooth : rough ::",
+        "choices": [
+          "soft : pillow",
+          "round : ball",
+          "quiet : loud",
+          "warm : blanket"
+        ],
+        "answer": 2
+      }
+    ],
+    "medium": [
+      {
+        "q": "barometer : air pressure ::",
+        "choices": [
+          "pencil : paper",
+          "odometer : distance",
+          "sieve : flour",
+          "bucket : water"
+        ],
+        "answer": 1
+      }
+    ],
+    "hard": [
+      {
+        "q": "mars : phobos ::",
+        "choices": [
+          "sun : light",
+          "comet : tail",
+          "saturn : titan",
+          "earth : ocean"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+}

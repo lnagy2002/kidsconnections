@@ -60,7 +60,8 @@
     "pigeon : coo :: horse : neigh",
     "empty : full :: open : door",
     "goat : kid :: sheep : lamb",
-    "wind : jacket :: snow : coat"
+    "wind : jacket :: snow : coat",
+    "smooth : rough :: quiet : loud"
   ],
   "medium": [
     "apple : fruit :: screwdriver : tool",
@@ -123,7 +124,8 @@
     "taxi : fleet :: soldier : army",
     "rain gauge : rainfall :: speedometer : speed",
     "trash can : litter :: envelope : letter",
-    "clever : smart :: glad : pleased"
+    "clever : smart :: glad : pleased",
+    "barometer : air pressure :: odometer : distance"
   ],
   "hard": [
     "happy : unhappy :: kind : unkind",
@@ -186,6 +188,7 @@
     "pentagon : 5 sides :: rhombus : 4 sides",
     "clay : harden :: paint : dry",
     "dim : dark :: breezy : windy",
-    "beekeeper : smoker :: dentist : drill"
+    "beekeeper : smoker :: dentist : drill",
+    "mars : phobos :: saturn : titan"
   ]
 }

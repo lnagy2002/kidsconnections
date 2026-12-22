@@ -1,0 +1,19 @@
+{
+  "easy": "FERN",
+  "medium": "SHELF",
+  "hard": "TUNNEL",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "A fern is a green plant with many small leaves."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "A flat board on a wall can hold books or toys."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A passage can go under or through something."
+    }
+  }
+}

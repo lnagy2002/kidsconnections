@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12222026-E",
+    "generatedAt": "2026-12-22T06:55:13.232Z",
+    "groups": [
+      {
+        "name": "Camping gear",
+        "items": [
+          "tent",
+          "sleeping bag",
+          "compass",
+          "canteen"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Plants found by a pond",
+        "items": [
+          "cattail",
+          "duckweed",
+          "water lily",
+          "bulrush"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things at a construction site",
+        "items": [
+          "brick",
+          "hard hat",
+          "crane",
+          "safety cone"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Pool gear",
+        "items": [
+          "goggles",
+          "kickboard",
+          "pool noodle",
+          "diving board"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete, visual categories with distinct sets of items."
+  },
+  "medium": {
+    "id": "12222026-M",
+    "generatedAt": "2026-12-22T06:55:13.232Z",
+    "groups": [
+      {
+        "name": "Words with a silent T",
+        "items": [
+          "listen",
+          "castle",
+          "whistle",
+          "fasten"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words beginning with tri- meaning three",
+        "items": [
+          "triangle",
+          "tricycle",
+          "tripod",
+          "triceratops"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Contractions",
+        "items": [
+          "can't",
+          "won't",
+          "didn't",
+          "shouldn't"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Punctuation marks",
+        "items": [
+          "comma",
+          "colon",
+          "semicolon",
+          "apostrophe"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "The contractions contain apostrophes, which may tempt you toward the punctuation group; each contraction is a word, not a punctuation mark."
+  },
+  "hard": {
+    "id": "12222026-H",
+    "generatedAt": "2026-12-22T06:55:13.232Z",
+    "groups": [
+      {
+        "name": "Stages in a story arc",
+        "items": [
+          "exposition",
+          "rising action",
+          "climax",
+          "falling action"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Features on a map",
+        "items": [
+          "contour line",
+          "grid",
+          "scale",
+          "legend"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Steps in a scientific investigation",
+        "items": [
+          "question",
+          "hypothesis",
+          "experiment",
+          "conclusion"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Ways to divide up a group task",
+        "items": [
+          "split",
+          "assign",
+          "delegate",
+          "rotate"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Some words have tempting alternate associations: a legend can be a tale, and a conclusion can finish a story, but the groups here use the map and investigation meanings."
+  }
+}

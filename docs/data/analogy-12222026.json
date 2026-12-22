@@ -1,0 +1,41 @@
+{
+  "date": "12222026",
+  "levels": {
+    "easy": [
+      {
+        "q": "rabbit : burrow ::",
+        "choices": [
+          "horse : saddle",
+          "fox : den",
+          "bee : honey",
+          "fish : scale"
+        ],
+        "answer": 1
+      }
+    ],
+    "medium": [
+      {
+        "q": "maraca : shake ::",
+        "choices": [
+          "saxophone : reed",
+          "piano : bench",
+          "tambourine : shake",
+          "drum : rhythm"
+        ],
+        "answer": 2
+      }
+    ],
+    "hard": [
+      {
+        "q": "goose : gaggle ::",
+        "choices": [
+          "lion : pride",
+          "bee : hive",
+          "horse : stable",
+          "wolf : howl"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

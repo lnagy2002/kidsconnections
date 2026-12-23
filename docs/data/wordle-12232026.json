@@ -1,0 +1,19 @@
+{
+  "easy": "KITE",
+  "medium": "CHAIR",
+  "hard": "GARDEN",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "A light toy that flies on a string."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "A seat with legs and a back."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A place where people grow flowers or vegetables."
+    }
+  }
+}

@@ -62,7 +62,8 @@
     "goat : kid :: sheep : lamb",
     "wind : jacket :: snow : coat",
     "smooth : rough :: quiet : loud",
-    "rabbit : burrow :: fox : den"
+    "rabbit : burrow :: fox : den",
+    "wind : windbreaker :: rain : raincoat"
   ],
   "medium": [
     "apple : fruit :: screwdriver : tool",
@@ -127,7 +128,8 @@
     "trash can : litter :: envelope : letter",
     "clever : smart :: glad : pleased",
     "barometer : air pressure :: odometer : distance",
-    "maraca : shake :: tambourine : shake"
+    "maraca : shake :: tambourine : shake",
+    "cub : bear :: gosling : goose"
   ],
   "hard": [
     "happy : unhappy :: kind : unkind",
@@ -192,6 +194,7 @@
     "dim : dark :: breezy : windy",
     "beekeeper : smoker :: dentist : drill",
     "mars : phobos :: saturn : titan",
-    "goose : gaggle :: lion : pride"
+    "goose : gaggle :: lion : pride",
+    "overcooking : burnt toast :: too much rain : muddy yard"
   ]
 }

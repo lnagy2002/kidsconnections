@@ -1,0 +1,41 @@
+{
+  "date": "12232026",
+  "levels": {
+    "easy": [
+      {
+        "q": "wind : windbreaker ::",
+        "choices": [
+          "rain : raincoat",
+          "bread : oven",
+          "milk : glass",
+          "sun : warm"
+        ],
+        "answer": 0
+      }
+    ],
+    "medium": [
+      {
+        "q": "cub : bear ::",
+        "choices": [
+          "nest : bird",
+          "gosling : goose",
+          "fur : rabbit",
+          "hive : bee"
+        ],
+        "answer": 1
+      }
+    ],
+    "hard": [
+      {
+        "q": "overcooking : burnt toast ::",
+        "choices": [
+          "knife : slice",
+          "too much rain : muddy yard",
+          "apple : red",
+          "bowl : soup"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

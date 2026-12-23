@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12232026-E",
+    "generatedAt": "2026-12-23T06:23:35.948Z",
+    "groups": [
+      {
+        "name": "Parts of a castle",
+        "items": [
+          "moat",
+          "turret",
+          "drawbridge",
+          "portcullis"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things in a sewing kit",
+        "items": [
+          "thimble",
+          "spool",
+          "needle",
+          "pincushion"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things at a circus",
+        "items": [
+          "trapeze",
+          "tightrope",
+          "juggler",
+          "clown"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things for a sleepover",
+        "items": [
+          "pajamas",
+          "pillowcase",
+          "flashlight",
+          "sleeping bag"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete sets with distinct settings and objects."
+  },
+  "medium": {
+    "id": "12232026-M",
+    "generatedAt": "2026-12-23T06:23:35.948Z",
+    "groups": [
+      {
+        "name": "Small things often ending in -let",
+        "items": [
+          "booklet",
+          "leaflet",
+          "piglet",
+          "droplet"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words ending in -ship",
+        "items": [
+          "friendship",
+          "kinship",
+          "courtship",
+          "hardship"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Direction words ending in -ward",
+        "items": [
+          "inward",
+          "outward",
+          "upward",
+          "homeward"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words ending in -smith",
+        "items": [
+          "blacksmith",
+          "goldsmith",
+          "silversmith",
+          "wordsmith"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Leaflet and booklet may suggest reading materials, but their shared word ending is the intended link."
+  },
+  "hard": {
+    "id": "12232026-H",
+    "generatedAt": "2026-12-23T06:23:35.948Z",
+    "groups": [
+      {
+        "name": "Phrases with “raise”",
+        "items": [
+          "awareness",
+          "funds",
+          "a question",
+          "an eyebrow"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Phrases with “break”",
+        "items": [
+          "a promise",
+          "a record",
+          "a habit",
+          "the silence"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Phrases with “hold”",
+        "items": [
+          "a grudge",
+          "your breath",
+          "a meeting",
+          "a note"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Phrases with “draw”",
+        "items": [
+          "a bath",
+          "a map",
+          "a conclusion",
+          "the curtains"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Look for the verb that naturally pairs with each phrase. “Record” may evoke music and “note” may evoke writing, but the intended links are “break a record” and “hold a note.”"
+  }
+}

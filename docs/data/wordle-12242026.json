@@ -1,0 +1,19 @@
+{
+  "easy": "LAMP",
+  "medium": "HONEY",
+  "hard": "GARDEN",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "It gives light in a room."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "Bees make this sweet food."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A place where people grow flowers or vegetables."
+    }
+  }
+}

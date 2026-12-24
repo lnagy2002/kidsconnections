@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12242026-E",
+    "generatedAt": "2026-12-24T06:32:36.194Z",
+    "groups": [
+      {
+        "name": "Playground equipment",
+        "items": [
+          "slide",
+          "seesaw",
+          "sandbox",
+          "monkey bars"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things used to tell time",
+        "items": [
+          "clock",
+          "stopwatch",
+          "sundial",
+          "hourglass"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Items in a sewing kit",
+        "items": [
+          "needle",
+          "thread",
+          "thimble",
+          "pincushion"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things in a doctor's office",
+        "items": [
+          "stethoscope",
+          "bandage",
+          "tongue depressor",
+          "exam table"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete groups with distinct, familiar items."
+  },
+  "medium": {
+    "id": "12242026-M",
+    "generatedAt": "2026-12-24T06:32:36.194Z",
+    "groups": [
+      {
+        "name": "Words with a silent first W",
+        "items": [
+          "wrist",
+          "write",
+          "wrap",
+          "wrong"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words that rhyme with shell",
+        "items": [
+          "bell",
+          "fell",
+          "spell",
+          "yell"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words beginning with three consonant letters",
+        "items": [
+          "splash",
+          "spring",
+          "string",
+          "scream"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words ending in -ump",
+        "items": [
+          "bump",
+          "clump",
+          "thump",
+          "stump"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Sound and spelling patterns provide a little wordplay and potential for near-misses."
+  },
+  "hard": {
+    "id": "12242026-H",
+    "generatedAt": "2026-12-24T06:32:36.194Z",
+    "groups": [
+      {
+        "name": "Words whose letters go in alphabetical order",
+        "items": [
+          "almost",
+          "biopsy",
+          "chintz",
+          "ghost"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Words spelled without A, E, I, O, or U",
+        "items": [
+          "crypt",
+          "lynx",
+          "myths",
+          "gypsy"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Words that start and end with the letter A",
+        "items": [
+          "area",
+          "antenna",
+          "algebra",
+          "amnesia"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Words with alternating consonants and vowels",
+        "items": [
+          "banana",
+          "tomato",
+          "potato",
+          "cabana"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Look closely at letter order and vowel patterns; the groups use different spelling rules."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "date": "12242026",
+  "levels": {
+    "easy": [
+      {
+        "q": "flashlight : light dark places ::",
+        "choices": [
+          "pinecone : seeds",
+          "compass : point north",
+          "owl : forest",
+          "moss : green"
+        ],
+        "answer": 1
+      }
+    ],
+    "medium": [
+      {
+        "q": "summer : berries ripen ::",
+        "choices": [
+          "spring : seeds sprout",
+          "forest : tall trees",
+          "winter : warm coats",
+          "autumn : cool air"
+        ],
+        "answer": 0
+      }
+    ],
+    "hard": [
+      {
+        "q": "elephant : herd ::",
+        "choices": [
+          "fox : den",
+          "owl : feathers",
+          "beaver : dam",
+          "dolphin : pod"
+        ],
+        "answer": 3
+      }
+    ]
+  }
+}

@@ -63,7 +63,8 @@
     "wind : jacket :: snow : coat",
     "smooth : rough :: quiet : loud",
     "rabbit : burrow :: fox : den",
-    "wind : windbreaker :: rain : raincoat"
+    "wind : windbreaker :: rain : raincoat",
+    "flashlight : light dark places :: compass : point north"
   ],
   "medium": [
     "apple : fruit :: screwdriver : tool",
@@ -129,7 +130,8 @@
     "clever : smart :: glad : pleased",
     "barometer : air pressure :: odometer : distance",
     "maraca : shake :: tambourine : shake",
-    "cub : bear :: gosling : goose"
+    "cub : bear :: gosling : goose",
+    "summer : berries ripen :: spring : seeds sprout"
   ],
   "hard": [
     "happy : unhappy :: kind : unkind",
@@ -195,6 +197,7 @@
     "beekeeper : smoker :: dentist : drill",
     "mars : phobos :: saturn : titan",
     "goose : gaggle :: lion : pride",
-    "overcooking : burnt toast :: too much rain : muddy yard"
+    "overcooking : burnt toast :: too much rain : muddy yard",
+    "elephant : herd :: dolphin : pod"
   ]
 }

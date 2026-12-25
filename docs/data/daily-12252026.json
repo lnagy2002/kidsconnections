@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12252026-E",
+    "generatedAt": "2026-12-25T06:43:36.230Z",
+    "groups": [
+      {
+        "name": "Things with spots",
+        "items": [
+          "ladybug",
+          "leopard",
+          "dalmatian",
+          "domino"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things you might find in a cave",
+        "items": [
+          "bat",
+          "geode",
+          "stalactite",
+          "stalagmite"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "First-aid supplies",
+        "items": [
+          "bandage",
+          "gauze",
+          "antiseptic",
+          "sling"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "A magician's props",
+        "items": [
+          "wand",
+          "handkerchief",
+          "deck of cards",
+          "top hat"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete categories with familiar objects."
+  },
+  "medium": {
+    "id": "12252026-M",
+    "generatedAt": "2026-12-25T06:43:36.230Z",
+    "groups": [
+      {
+        "name": "Nouns with vowel-changing plurals",
+        "items": [
+          "man",
+          "foot",
+          "goose",
+          "mouse"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words that double the last consonant before adding -ing",
+        "items": [
+          "run",
+          "hop",
+          "swim",
+          "clap"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words where “ow” sounds like the end of “go”",
+        "items": [
+          "snow",
+          "window",
+          "pillow",
+          "elbow"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words where “ow” sounds like the end of “cow”",
+        "items": [
+          "brown",
+          "crown",
+          "flower",
+          "towel"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "The two “ow” groups are a deliberate sound-alike spelling trap; each word fits only its own pronunciation group."
+  },
+  "hard": {
+    "id": "12252026-H",
+    "generatedAt": "2026-12-25T06:43:36.230Z",
+    "groups": [
+      {
+        "name": "Kinds of evidence that can support a claim",
+        "items": [
+          "statistic",
+          "observation",
+          "testimony",
+          "example"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Clues that can reveal someone's personality",
+        "items": [
+          "habit",
+          "gesture",
+          "reaction",
+          "decision"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Reasons someone might revise a plan",
+        "items": [
+          "delay",
+          "weather",
+          "discovery",
+          "shortage"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Signs that an explanation may be incomplete",
+        "items": [
+          "omission",
+          "contradiction",
+          "vague term",
+          "missing step"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "The connections are more conceptual; some items may sound like clues or evidence in another context, but each group has a distinct role."
+  }
+}

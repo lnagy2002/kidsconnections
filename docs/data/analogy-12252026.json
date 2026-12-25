@@ -1,0 +1,41 @@
+{
+  "date": "12252026",
+  "levels": {
+    "easy": [
+      {
+        "q": "cold : sweater ::",
+        "choices": [
+          "moon : crater",
+          "snow : boots",
+          "cake : oven",
+          "fish : pond"
+        ],
+        "answer": 1
+      }
+    ],
+    "medium": [
+      {
+        "q": "silk : scarf ::",
+        "choices": [
+          "mars : planet",
+          "wheel : car",
+          "clay : vase",
+          "chef : kitchen"
+        ],
+        "answer": 2
+      }
+    ],
+    "hard": [
+      {
+        "q": "zebra : herd ::",
+        "choices": [
+          "saturn : rings",
+          "octagon : 8 sides",
+          "rabbit : burrow",
+          "goose : flock"
+        ],
+        "answer": 3
+      }
+    ]
+  }
+}

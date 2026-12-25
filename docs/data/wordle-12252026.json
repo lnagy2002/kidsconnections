@@ -1,0 +1,19 @@
+{
+  "easy": "KITE",
+  "medium": "OCEAN",
+  "hard": "JIGSAW",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "A toy that flies high in the wind."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "A huge body of salty water."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A picture cut into many small pieces for a game."
+    }
+  }
+}

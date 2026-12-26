@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12262026-E",
+    "generatedAt": "2026-12-26T06:26:03.984Z",
+    "groups": [
+      {
+        "name": "Cone-shaped objects",
+        "items": [
+          "funnel",
+          "megaphone",
+          "party hat",
+          "traffic cone"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things with hinges",
+        "items": [
+          "gate",
+          "door",
+          "jewelry box",
+          "eyeglasses"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Picnic supplies",
+        "items": [
+          "blanket",
+          "cooler",
+          "basket",
+          "thermos"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Tools for building a sandcastle",
+        "items": [
+          "bucket",
+          "sieve",
+          "mold",
+          "spade"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete, visual connections with distinct item sets."
+  },
+  "medium": {
+    "id": "12262026-M",
+    "generatedAt": "2026-12-26T06:26:03.984Z",
+    "groups": [
+      {
+        "name": "Words ending in -ness",
+        "items": [
+          "kindness",
+          "darkness",
+          "sickness",
+          "softness"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words ending in -ment",
+        "items": [
+          "payment",
+          "movement",
+          "enjoyment",
+          "pavement"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words ending in -tion",
+        "items": [
+          "invention",
+          "vacation",
+          "direction",
+          "collection"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words ending in -able",
+        "items": [
+          "washable",
+          "breakable",
+          "readable",
+          "portable"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "The similar-looking word endings invite comparison, but each word belongs to only one ending group."
+  },
+  "hard": {
+    "id": "12262026-H",
+    "generatedAt": "2026-12-26T06:26:03.984Z",
+    "groups": [
+      {
+        "name": "Feelings or behaviors that can spread",
+        "items": [
+          "laughter",
+          "yawning",
+          "panic",
+          "enthusiasm"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Things that can be broken without being physical objects",
+        "items": [
+          "silence",
+          "promise",
+          "rule",
+          "record"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Things you can lose without misplacing",
+        "items": [
+          "patience",
+          "focus",
+          "balance",
+          "temper"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Things that can be inherited",
+        "items": [
+          "accent",
+          "property",
+          "eye color",
+          "surname"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "These groups rely on figurative or less literal meanings; each item has one intended connection."
+  }
+}

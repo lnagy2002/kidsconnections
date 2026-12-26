@@ -1,0 +1,19 @@
+{
+  "easy": "TREE",
+  "medium": "TIGER",
+  "hard": "PLANET",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "A tall plant with a trunk, branches, and leaves."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "A large wild cat with orange fur and black stripes."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A large round object that travels around a star."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "date": "12262026",
+  "levels": {
+    "easy": [
+      {
+        "q": "sun : moon ::",
+        "choices": [
+          "owl : nest",
+          "morning : evening",
+          "key : lock",
+          "wheel : axle"
+        ],
+        "answer": 1
+      }
+    ],
+    "medium": [
+      {
+        "q": "wrench : turn ::",
+        "choices": [
+          "engine : machine",
+          "tiny : small",
+          "drill : bore",
+          "summer : winter"
+        ],
+        "answer": 2
+      }
+    ],
+    "hard": [
+      {
+        "q": "lock : unlock ::",
+        "choices": [
+          "happy : sad",
+          "hexagon : 6 sides",
+          "tie : untie",
+          "wolf : pack"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+}

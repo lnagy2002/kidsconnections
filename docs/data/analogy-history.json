@@ -65,7 +65,8 @@
     "rabbit : burrow :: fox : den",
     "wind : windbreaker :: rain : raincoat",
     "flashlight : light dark places :: compass : point north",
-    "cold : sweater :: snow : boots"
+    "cold : sweater :: snow : boots",
+    "sun : moon :: morning : evening"
   ],
   "medium": [
     "apple : fruit :: screwdriver : tool",
@@ -133,7 +134,8 @@
     "maraca : shake :: tambourine : shake",
     "cub : bear :: gosling : goose",
     "summer : berries ripen :: spring : seeds sprout",
-    "silk : scarf :: clay : vase"
+    "silk : scarf :: clay : vase",
+    "wrench : turn :: drill : bore"
   ],
   "hard": [
     "happy : unhappy :: kind : unkind",
@@ -201,6 +203,7 @@
     "goose : gaggle :: lion : pride",
     "overcooking : burnt toast :: too much rain : muddy yard",
     "elephant : herd :: dolphin : pod",
-    "zebra : herd :: goose : flock"
+    "zebra : herd :: goose : flock",
+    "lock : unlock :: tie : untie"
   ]
 }

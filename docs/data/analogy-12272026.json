@@ -1,0 +1,41 @@
+{
+  "date": "12272026",
+  "levels": {
+    "easy": [
+      {
+        "q": "pear : tree ::",
+        "choices": [
+          "bread : oven",
+          "cat : kitten",
+          "corn : stalk",
+          "fish : pond"
+        ],
+        "answer": 2
+      }
+    ],
+    "medium": [
+      {
+        "q": "neat : tidy ::",
+        "choices": [
+          "wallet : money",
+          "wheel : car",
+          "quiet : noise",
+          "clever : smart"
+        ],
+        "answer": 3
+      }
+    ],
+    "hard": [
+      {
+        "q": "carpenter : chisel ::",
+        "choices": [
+          "teacher : classroom",
+          "farmer : crops",
+          "doctor : patient",
+          "artist : gallery"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

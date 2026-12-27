@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12272026-E",
+    "generatedAt": "2026-12-27T06:16:53.414Z",
+    "groups": [
+      {
+        "name": "Parts of a bicycle",
+        "items": [
+          "pedal",
+          "handlebar",
+          "chain",
+          "saddle"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things with hinges",
+        "items": [
+          "gate",
+          "cabinet",
+          "laptop",
+          "toolbox"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things at a campsite",
+        "items": [
+          "tent",
+          "lantern",
+          "sleeping bag",
+          "canteen"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Pasta shapes and types",
+        "items": [
+          "fusilli",
+          "penne",
+          "farfalle",
+          "macaroni"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete, easy-to-picture categories with distinct items."
+  },
+  "medium": {
+    "id": "12272026-M",
+    "generatedAt": "2026-12-27T06:16:53.414Z",
+    "groups": [
+      {
+        "name": "Words that become another word when you remove the first letter",
+        "items": [
+          "plane",
+          "smile",
+          "start",
+          "plate"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words that can follow “cold” in a familiar phrase",
+        "items": [
+          "snap",
+          "shoulder",
+          "feet",
+          "turkey"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Courtroom vocabulary",
+        "items": [
+          "jury",
+          "gavel",
+          "witness",
+          "verdict"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Gear for exploring a cave",
+        "items": [
+          "helmet",
+          "headlamp",
+          "rope",
+          "chalk"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Wordplay and familiar associations add a little challenge; some items may suggest other settings, but each has one intended group."
+  },
+  "hard": {
+    "id": "12272026-H",
+    "generatedAt": "2026-12-27T06:16:53.414Z",
+    "groups": [
+      {
+        "name": "Words meaning very small",
+        "items": [
+          "tiny",
+          "teeny",
+          "miniature",
+          "microscopic"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Words for looking carefully",
+        "items": [
+          "inspect",
+          "examine",
+          "study",
+          "observe"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Ways to comfort someone",
+        "items": [
+          "soothe",
+          "console",
+          "reassure",
+          "calm"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Words for feeling confused",
+        "items": [
+          "puzzled",
+          "baffled",
+          "bewildered",
+          "perplexed"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "These groups rely on close shades of meaning; several words may seem related at first, so focus on the most precise connection."
+  }
+}

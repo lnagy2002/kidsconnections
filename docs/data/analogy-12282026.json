@@ -1,0 +1,41 @@
+{
+  "date": "12282026",
+  "levels": {
+    "easy": [
+      {
+        "q": "owl : hoot ::",
+        "choices": [
+          "apple : tree",
+          "square : board",
+          "duck : quack",
+          "fish : swim"
+        ],
+        "answer": 2
+      }
+    ],
+    "medium": [
+      {
+        "q": "arcade : play ::",
+        "choices": [
+          "wallet : money",
+          "park : play",
+          "piano : press keys",
+          "pencil : write"
+        ],
+        "answer": 1
+      }
+    ],
+    "hard": [
+      {
+        "q": "first round : final round ::",
+        "choices": [
+          "toy : game",
+          "first level : last level",
+          "dropped toy : broken toy",
+          "square : 4 corners"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

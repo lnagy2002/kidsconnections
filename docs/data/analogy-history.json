@@ -67,7 +67,8 @@
     "flashlight : light dark places :: compass : point north",
     "cold : sweater :: snow : boots",
     "sun : moon :: morning : evening",
-    "pear : tree :: corn : stalk"
+    "pear : tree :: corn : stalk",
+    "owl : hoot :: duck : quack"
   ],
   "medium": [
     "apple : fruit :: screwdriver : tool",
@@ -137,7 +138,8 @@
     "summer : berries ripen :: spring : seeds sprout",
     "silk : scarf :: clay : vase",
     "wrench : turn :: drill : bore",
-    "neat : tidy :: clever : smart"
+    "neat : tidy :: clever : smart",
+    "arcade : play :: park : play"
   ],
   "hard": [
     "happy : unhappy :: kind : unkind",
@@ -207,6 +209,7 @@
     "elephant : herd :: dolphin : pod",
     "zebra : herd :: goose : flock",
     "lock : unlock :: tie : untie",
-    "carpenter : chisel :: farmer : crops"
+    "carpenter : chisel :: farmer : crops",
+    "first round : final round :: first level : last level"
   ]
 }

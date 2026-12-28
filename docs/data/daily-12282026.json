@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12282026-E",
+    "generatedAt": "2026-12-28T07:11:14.824Z",
+    "groups": [
+      {
+        "name": "Vegetables that grow underground",
+        "items": [
+          "beet",
+          "turnip",
+          "parsnip",
+          "rutabaga"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Materials birds use to build a nest",
+        "items": [
+          "twigs",
+          "moss",
+          "grass",
+          "feathers"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Parts of a sailing vessel",
+        "items": [
+          "mast",
+          "keel",
+          "bow",
+          "stern"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Baked treats",
+        "items": [
+          "cupcake",
+          "pretzel",
+          "tart",
+          "baguette"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Four concrete groups with distinct items."
+  },
+  "medium": {
+    "id": "12282026-M",
+    "generatedAt": "2026-12-28T07:11:14.824Z",
+    "groups": [
+      {
+        "name": "Words that can follow “high”",
+        "items": [
+          "five",
+          "school",
+          "chair",
+          "tide"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words that can follow “wild”",
+        "items": [
+          "guess",
+          "west",
+          "child",
+          "ride"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words that can follow “green”",
+        "items": [
+          "thumb",
+          "bean",
+          "light",
+          "apple"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words that can follow “full”",
+        "items": [
+          "moon",
+          "stop",
+          "circle",
+          "bloom"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Phrase links provide the challenge; “tide” may bring “moon” to mind, but it completes “high tide.”"
+  },
+  "hard": {
+    "id": "12282026-H",
+    "generatedAt": "2026-12-28T07:11:14.824Z",
+    "groups": [
+      {
+        "name": "Nonverbal signals",
+        "items": [
+          "thumbs-up",
+          "hand wave",
+          "head nod",
+          "eye roll"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Ways to decide who goes first",
+        "items": [
+          "rotation",
+          "alphabetical order",
+          "random draw",
+          "first-come-first-served"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Keepsakes that can preserve a memory",
+        "items": [
+          "snapshot",
+          "diary",
+          "scrapbook",
+          "souvenir"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Formal approaches for settling a disagreement",
+        "items": [
+          "compromise",
+          "mediation",
+          "negotiation",
+          "arbitration"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "The connections are more conceptual; a gesture might happen during a disagreement, but it is not itself a way to settle one."
+  }
+}

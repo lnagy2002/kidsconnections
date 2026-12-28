@@ -1,0 +1,19 @@
+{
+  "easy": "FORK",
+  "medium": "CROWN",
+  "hard": "PLANET",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "You use this tool to pick up food."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "A king or queen may wear this on their head."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A large round object that travels around a star."
+    }
+  }
+}

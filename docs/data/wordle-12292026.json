@@ -1,0 +1,19 @@
+{
+  "easy": "KITE",
+  "medium": "APPLE",
+  "hard": "CASTLE",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "A toy that flies high on a windy day."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "A round fruit that can be red or green."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A large stone home where kings and queens once lived."
+    }
+  }
+}

@@ -68,7 +68,8 @@
     "cold : sweater :: snow : boots",
     "sun : moon :: morning : evening",
     "pear : tree :: corn : stalk",
-    "owl : hoot :: duck : quack"
+    "owl : hoot :: duck : quack",
+    "rain : boots :: sun : hat"
   ],
   "medium": [
     "apple : fruit :: screwdriver : tool",
@@ -139,7 +140,8 @@
     "silk : scarf :: clay : vase",
     "wrench : turn :: drill : bore",
     "neat : tidy :: clever : smart",
-    "arcade : play :: park : play"
+    "arcade : play :: park : play",
+    "xylophone : tap :: harp : pluck"
   ],
   "hard": [
     "happy : unhappy :: kind : unkind",
@@ -210,6 +212,7 @@
     "zebra : herd :: goose : flock",
     "lock : unlock :: tie : untie",
     "carpenter : chisel :: farmer : crops",
-    "first round : final round :: first level : last level"
+    "first round : final round :: first level : last level",
+    "milk : sour :: fruit : ripen"
   ]
 }

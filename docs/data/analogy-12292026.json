@@ -1,0 +1,41 @@
+{
+  "date": "12292026",
+  "levels": {
+    "easy": [
+      {
+        "q": "rain : boots ::",
+        "choices": [
+          "horse : stable",
+          "sun : hat",
+          "eyes : blink",
+          "rain : cloud"
+        ],
+        "answer": 1
+      }
+    ],
+    "medium": [
+      {
+        "q": "xylophone : tap ::",
+        "choices": [
+          "harp : pluck",
+          "farmer : plant",
+          "sound : loud",
+          "barn : cow"
+        ],
+        "answer": 0
+      }
+    ],
+    "hard": [
+      {
+        "q": "milk : sour ::",
+        "choices": [
+          "wool : sheep",
+          "fruit : ripen",
+          "water : pour",
+          "glass : clear"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

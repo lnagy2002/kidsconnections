@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12292026-E",
+    "generatedAt": "2026-12-29T07:32:20.670Z",
+    "groups": [
+      {
+        "name": "Devices with screens",
+        "items": [
+          "tablet",
+          "laptop",
+          "television",
+          "smartphone"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things with a spout",
+        "items": [
+          "teapot",
+          "watering can",
+          "gravy boat",
+          "oil can"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things that spin",
+        "items": [
+          "top",
+          "pinwheel",
+          "ceiling fan",
+          "record"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things you can squeeze",
+        "items": [
+          "sponge",
+          "stress ball",
+          "toothpaste tube",
+          "ketchup packet"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete groups with visually recognizable examples."
+  },
+  "medium": {
+    "id": "12292026-M",
+    "generatedAt": "2026-12-29T07:32:20.670Z",
+    "groups": [
+      {
+        "name": "Words made from the same letters as another word",
+        "items": [
+          "below",
+          "elbow",
+          "inch",
+          "chin"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Alliterative two-word phrases",
+        "items": [
+          "bright button",
+          "sleepy squirrel",
+          "dizzy dragon",
+          "tiny trumpet"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words that are homophones of another item here",
+        "items": [
+          "knight",
+          "night",
+          "flour",
+          "flower"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words where “ea” sounds like the vowel in “bed”",
+        "items": [
+          "bread",
+          "spread",
+          "thread",
+          "sweat"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "The food connection between bread and flour may be tempting, but the groups are based on spelling patterns and wordplay."
+  },
+  "hard": {
+    "id": "12292026-H",
+    "generatedAt": "2026-12-29T07:32:20.670Z",
+    "groups": [
+      {
+        "name": "Words that signal possibility",
+        "items": [
+          "maybe",
+          "perhaps",
+          "possibly",
+          "likely"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Regard that can be earned from others",
+        "items": [
+          "trust",
+          "respect",
+          "admiration",
+          "approval"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Ways to make an exchange",
+        "items": [
+          "barter",
+          "swap",
+          "trade",
+          "exchange"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Helpful attitudes toward a new challenge",
+        "items": [
+          "curiosity",
+          "courage",
+          "patience",
+          "optimism"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Some items, such as respect or courage, can sound like general personal qualities; sort by the more specific connection in each group."
+  }
+}

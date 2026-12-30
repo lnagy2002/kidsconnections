@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12302026-E",
+    "generatedAt": "2026-12-30T06:58:33.495Z",
+    "groups": [
+      {
+        "name": "Parts of a flower",
+        "items": [
+          "petal",
+          "sepal",
+          "stamen",
+          "pistil"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Tools for cleaning floors",
+        "items": [
+          "broom",
+          "mop",
+          "vacuum",
+          "dustpan"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Computer accessories",
+        "items": [
+          "keyboard",
+          "monitor",
+          "mouse",
+          "printer"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Kinds of bread",
+        "items": [
+          "pita",
+          "bagel",
+          "naan",
+          "baguette"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete categories with distinct items."
+  },
+  "medium": {
+    "id": "12302026-M",
+    "generatedAt": "2026-12-30T06:58:33.495Z",
+    "groups": [
+      {
+        "name": "Words hiding an animal name",
+        "items": [
+          "education",
+          "separate",
+          "planet",
+          "grape"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words containing “one”",
+        "items": [
+          "stone",
+          "alone",
+          "phone",
+          "money"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words with a doubled letter",
+        "items": [
+          "rabbit",
+          "letter",
+          "kitten",
+          "balloon"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words made by adding S to another word",
+        "items": [
+          "stop",
+          "spin",
+          "slip",
+          "star"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Look closely at the spelling: some familiar-looking words have a hidden pattern."
+  },
+  "hard": {
+    "id": "12302026-H",
+    "generatedAt": "2026-12-30T06:58:33.495Z",
+    "groups": [
+      {
+        "name": "Ways information can be arranged",
+        "items": [
+          "sequence",
+          "hierarchy",
+          "cycle",
+          "network"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Memory strategies",
+        "items": [
+          "acronym",
+          "chunking",
+          "visualization",
+          "repetition"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Physical changes of matter",
+        "items": [
+          "melting",
+          "freezing",
+          "evaporation",
+          "condensation"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Ways to show a number",
+        "items": [
+          "numeral",
+          "word form",
+          "tally",
+          "expanded form"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Some terms may suggest another topic at first glance, but each has one best-fitting group."
+  }
+}

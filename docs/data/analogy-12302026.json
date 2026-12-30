@@ -1,0 +1,41 @@
+{
+  "date": "12302026",
+  "levels": {
+    "easy": [
+      {
+        "q": "rectangle : door ::",
+        "choices": [
+          "scissors : cut",
+          "triangle : nacho",
+          "soft : hard",
+          "cup : water"
+        ],
+        "answer": 1
+      }
+    ],
+    "medium": [
+      {
+        "q": "bakery : bake ::",
+        "choices": [
+          "tadpole : frog",
+          "ladle : serve",
+          "bakery : bread",
+          "kitchen : cook"
+        ],
+        "answer": 3
+      }
+    ],
+    "hard": [
+      {
+        "q": "cartographer : compass ::",
+        "choices": [
+          "miserly : stingy",
+          "rigid : flexible",
+          "painter : portrait",
+          "cartographer : map"
+        ],
+        "answer": 3
+      }
+    ]
+  }
+}

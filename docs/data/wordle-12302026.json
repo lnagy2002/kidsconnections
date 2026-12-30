@@ -1,0 +1,19 @@
+{
+  "easy": "LAMP",
+  "medium": "TIGER",
+  "hard": "CASTLE",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "A light you can turn on in a room."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "A large striped cat that lives in the wild."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A strong building where a king or queen might live."
+    }
+  }
+}

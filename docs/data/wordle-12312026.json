@@ -1,0 +1,19 @@
+{
+  "easy": "LAMP",
+  "medium": "TIGER",
+  "hard": "CASTLE",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "It gives light when a room is dark."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "This large wild cat has stripes."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "It is a strong building where a king or queen might live."
+    }
+  }
+}

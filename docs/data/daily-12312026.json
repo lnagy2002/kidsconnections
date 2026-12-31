@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "12312026-E",
+    "generatedAt": "2026-12-31T07:02:28.000Z",
+    "groups": [
+      {
+        "name": "Gear for rainy weather",
+        "items": [
+          "umbrella",
+          "poncho",
+          "raincoat",
+          "galoshes"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Brushes with bristles",
+        "items": [
+          "toothbrush",
+          "hairbrush",
+          "paintbrush",
+          "scrub brush"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Frozen desserts",
+        "items": [
+          "gelato",
+          "sorbet",
+          "granita",
+          "frozen yogurt"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Paper products",
+        "items": [
+          "napkin",
+          "envelope",
+          "tissue",
+          "paper bag"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete, familiar categories with distinct items."
+  },
+  "medium": {
+    "id": "12312026-M",
+    "generatedAt": "2026-12-31T07:02:28.000Z",
+    "groups": [
+      {
+        "name": "Words that imitate sounds",
+        "items": [
+          "click",
+          "whirr",
+          "buzz",
+          "clang"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words containing the consecutive letters AIR",
+        "items": [
+          "fairy",
+          "lair",
+          "dairy",
+          "hair"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Objects that fold flat",
+        "items": [
+          "folding cot",
+          "card table",
+          "ironing board",
+          "accordion screen"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Objects with a dial",
+        "items": [
+          "radio",
+          "thermostat",
+          "speedometer",
+          "bathroom scale"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Word patterns and object features offer a few tempting crossovers, but each item has one intended fit."
+  },
+  "hard": {
+    "id": "12312026-H",
+    "generatedAt": "2026-12-31T07:02:28.000Z",
+    "groups": [
+      {
+        "name": "Costs besides money",
+        "items": [
+          "time",
+          "effort",
+          "attention",
+          "opportunity"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Elements of an effective rule",
+        "items": [
+          "clarity",
+          "consistency",
+          "fairness",
+          "flexibility"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Forms of helpful feedback",
+        "items": [
+          "praise",
+          "question",
+          "suggestion",
+          "correction"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Things that can represent a community",
+        "items": [
+          "motto",
+          "emblem",
+          "tradition",
+          "dialect"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "These groups rely on abstract connections; broad associations may be tempting, but the category meanings distinguish the sets."
+  }
+}

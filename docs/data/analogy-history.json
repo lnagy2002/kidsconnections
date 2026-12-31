@@ -70,7 +70,8 @@
     "pear : tree :: corn : stalk",
     "owl : hoot :: duck : quack",
     "rain : boots :: sun : hat",
-    "rectangle : door :: triangle : nacho"
+    "rectangle : door :: triangle : nacho",
+    "loud : quiet :: bright : dim"
   ],
   "medium": [
     "apple : fruit :: screwdriver : tool",
@@ -143,7 +144,8 @@
     "neat : tidy :: clever : smart",
     "arcade : play :: park : play",
     "xylophone : tap :: harp : pluck",
-    "bakery : bake :: kitchen : cook"
+    "bakery : bake :: kitchen : cook",
+    "glad : happy :: tiny : small"
   ],
   "hard": [
     "happy : unhappy :: kind : unkind",
@@ -216,6 +218,7 @@
     "carpenter : chisel :: farmer : crops",
     "first round : final round :: first level : last level",
     "milk : sour :: fruit : ripen",
-    "cartographer : compass :: cartographer : map"
+    "cartographer : compass :: cartographer : map",
+    "iron : rust :: copper : tarnish"
   ]
 }

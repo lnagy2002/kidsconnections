@@ -1,0 +1,41 @@
+{
+  "date": "12312026",
+  "levels": {
+    "easy": [
+      {
+        "q": "loud : quiet ::",
+        "choices": [
+          "spoon : eat",
+          "bright : dim",
+          "rain : puddle",
+          "bird : wing"
+        ],
+        "answer": 1
+      }
+    ],
+    "medium": [
+      {
+        "q": "glad : happy ::",
+        "choices": [
+          "tiny : small",
+          "rake : garden",
+          "tulip : stem",
+          "singer : song"
+        ],
+        "answer": 0
+      }
+    ],
+    "hard": [
+      {
+        "q": "iron : rust ::",
+        "choices": [
+          "wool : sweater",
+          "copper : tarnish",
+          "gold : ring",
+          "iron : tool"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

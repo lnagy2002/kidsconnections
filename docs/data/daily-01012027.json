@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "01012027-E",
+    "generatedAt": "2027-01-01T07:27:07.469Z",
+    "groups": [
+      {
+        "name": "Musical instruments",
+        "items": [
+          "drum",
+          "flute",
+          "tambourine",
+          "trumpet"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things made of glass",
+        "items": [
+          "vase",
+          "jar",
+          "window",
+          "drinking glass"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Balls that bounce",
+        "items": [
+          "basketball",
+          "tennis ball",
+          "superball",
+          "ping-pong ball"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things with a handle",
+        "items": [
+          "bucket",
+          "suitcase",
+          "teacup",
+          "frying pan"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete, easy-to-picture groups."
+  },
+  "medium": {
+    "id": "01012027-M",
+    "generatedAt": "2027-01-01T07:27:07.469Z",
+    "groups": [
+      {
+        "name": "Compound words beginning with “day”",
+        "items": [
+          "daylight",
+          "daydream",
+          "daycare",
+          "daytime"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words ending in “-room”",
+        "items": [
+          "bedroom",
+          "classroom",
+          "bathroom",
+          "mushroom"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words that rhyme with “train”",
+        "items": [
+          "brain",
+          "chain",
+          "grain",
+          "stain"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Words starting with a two-letter consonant sound",
+        "items": [
+          "ship",
+          "chin",
+          "photo",
+          "when"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Mushroom fits by its ending, even though it is not a kind of room."
+  },
+  "hard": {
+    "id": "01012027-H",
+    "generatedAt": "2027-01-01T07:27:07.469Z",
+    "groups": [
+      {
+        "name": "Ways to reduce intensity",
+        "items": [
+          "dim",
+          "mute",
+          "soften",
+          "dull"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Ways to walk slowly",
+        "items": [
+          "stroll",
+          "amble",
+          "meander",
+          "shuffle"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Quiet sounds",
+        "items": [
+          "hum",
+          "murmur",
+          "whisper",
+          "rustle"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "A very small amount",
+        "items": [
+          "dab",
+          "dash",
+          "pinch",
+          "speck"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "Some ideas are close: “mute” relates to quiet sounds, while “dash” can also mean a quick run. Each item has one intended fit."
+  }
+}

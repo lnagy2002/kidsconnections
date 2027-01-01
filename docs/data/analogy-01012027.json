@@ -1,0 +1,41 @@
+{
+  "date": "01012027",
+  "levels": {
+    "easy": [
+      {
+        "q": "sheep : bleat ::",
+        "choices": [
+          "horse : stable",
+          "frog : croak",
+          "bee : honey",
+          "fish : swim"
+        ],
+        "answer": 1
+      }
+    ],
+    "medium": [
+      {
+        "q": "trowel : dig ::",
+        "choices": [
+          "winter : ponds freeze",
+          "piano : press keys",
+          "ladle : serve",
+          "chef : kitchen"
+        ],
+        "answer": 2
+      }
+    ],
+    "hard": [
+      {
+        "q": "rubber : stretch ::",
+        "choices": [
+          "fever : medicine",
+          "metal : bend",
+          "earthquake : building collapse",
+          "stapler : paper"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+}

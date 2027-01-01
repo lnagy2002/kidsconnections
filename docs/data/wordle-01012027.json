@@ -1,0 +1,19 @@
+{
+  "easy": "KITE",
+  "medium": "APPLE",
+  "hard": "GARDEN",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "It flies in the sky on a windy day."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "This fruit can be red, green, or yellow."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A place where people grow flowers or food."
+    }
+  }
+}

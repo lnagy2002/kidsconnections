@@ -72,7 +72,8 @@
     "rain : boots :: sun : hat",
     "rectangle : door :: triangle : nacho",
     "loud : quiet :: bright : dim",
-    "sheep : bleat :: frog : croak"
+    "sheep : bleat :: frog : croak",
+    "hot : cold :: up : down"
   ],
   "medium": [
     "apple : fruit :: screwdriver : tool",
@@ -147,7 +148,8 @@
     "xylophone : tap :: harp : pluck",
     "bakery : bake :: kitchen : cook",
     "glad : happy :: tiny : small",
-    "trowel : dig :: ladle : serve"
+    "trowel : dig :: ladle : serve",
+    "silent : quiet :: calm : peaceful"
   ],
   "hard": [
     "happy : unhappy :: kind : unkind",
@@ -222,6 +224,7 @@
     "milk : sour :: fruit : ripen",
     "cartographer : compass :: cartographer : map",
     "iron : rust :: copper : tarnish",
-    "rubber : stretch :: metal : bend"
+    "rubber : stretch :: metal : bend",
+    "possible : impossible :: visible : invisible"
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "date": "01022027",
+  "levels": {
+    "easy": [
+      {
+        "q": "hot : cold ::",
+        "choices": [
+          "broom : sweep",
+          "dog : puppy",
+          "up : down",
+          "lemon : yellow"
+        ],
+        "answer": 2
+      }
+    ],
+    "medium": [
+      {
+        "q": "silent : quiet ::",
+        "choices": [
+          "pliers : grip",
+          "calm : peaceful",
+          "hour : minute",
+          "hammer : metal"
+        ],
+        "answer": 1
+      }
+    ],
+    "hard": [
+      {
+        "q": "possible : impossible ::",
+        "choices": [
+          "visible : invisible",
+          "hammer : nail",
+          "winter : spring",
+          "broken : fixed"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "easy": {
+    "id": "01022027-E",
+    "generatedAt": "2027-01-02T06:55:25.779Z",
+    "groups": [
+      {
+        "name": "Things with a handle",
+        "items": [
+          "suitcase",
+          "umbrella",
+          "bucket",
+          "toolbox"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Objects made of glass",
+        "items": [
+          "glass bottle",
+          "windowpane",
+          "marble",
+          "drinking glass"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Bathroom items",
+        "items": [
+          "bathmat",
+          "soap",
+          "shampoo",
+          "shower curtain"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "name": "Things with buttons",
+        "items": [
+          "shirt",
+          "remote control",
+          "calculator",
+          "game controller"
+        ],
+        "difficulty": "easy"
+      }
+    ],
+    "notes": "Concrete categories with familiar objects."
+  },
+  "medium": {
+    "id": "01022027-M",
+    "generatedAt": "2027-01-02T06:55:25.779Z",
+    "groups": [
+      {
+        "name": "Blended words",
+        "items": [
+          "brunch",
+          "smog",
+          "motel",
+          "spork"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Compound words ending in “room”",
+        "items": [
+          "classroom",
+          "bedroom",
+          "bathroom",
+          "playroom"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Compound words beginning with “fire”",
+        "items": [
+          "firefly",
+          "fireplace",
+          "firecracker",
+          "fireworks"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "name": "Compound words beginning with “snow”",
+        "items": [
+          "snowflake",
+          "snowman",
+          "snowball",
+          "snowshoe"
+        ],
+        "difficulty": "medium"
+      }
+    ],
+    "notes": "Some compounds may suggest other familiar themes, but each group is sorted by its specific word pattern."
+  },
+  "hard": {
+    "id": "01022027-H",
+    "generatedAt": "2027-01-02T06:55:25.779Z",
+    "groups": [
+      {
+        "name": "Characteristics of sound",
+        "items": [
+          "pitch",
+          "volume",
+          "tempo",
+          "timbre"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Types of questions",
+        "items": [
+          "probing",
+          "clarifying",
+          "rhetorical",
+          "leading"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Forms of communication",
+        "items": [
+          "memo",
+          "speech",
+          "postcard",
+          "announcement"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "name": "Outlooks about what may happen",
+        "items": [
+          "hope",
+          "worry",
+          "expectation",
+          "anticipation"
+        ],
+        "difficulty": "hard"
+      }
+    ],
+    "notes": "A few terms may evoke neighboring ideas—for example, “pitch” can suggest a speech—but each belongs to one intended category."
+  }
+}

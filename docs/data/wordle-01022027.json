@@ -1,0 +1,19 @@
+{
+  "easy": "LAMP",
+  "medium": "OCEAN",
+  "hard": "CASTLE",
+  "definitions": {
+    "easy": {
+      "pos": "noun",
+      "text": "It gives light when a room is dark."
+    },
+    "medium": {
+      "pos": "noun",
+      "text": "A huge body of salt water covers much of Earth."
+    },
+    "hard": {
+      "pos": "noun",
+      "text": "A strong old building with tall walls and towers."
+    }
+  }
+}
